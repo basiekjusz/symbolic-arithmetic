@@ -106,3 +106,21 @@ def pair(family: str, seed: int, index: int, *, base: int = 10, digits: int = 20
             "prompt": _prompt(family, base, shown, maps, out, count), "answer": remap(result, out),
         })
     return rows
+
+
+SEED = 2026111950
+LENGTHS = (4, 20, 60, 120, 240)
+PAIRS_PER_LENGTH = 50
+
+
+def problem_set() -> list[dict]:
+    """The reported stress test: long addition, 50 pairs per operand length."""
+    rows = []
+    for digits in LENGTHS:
+        for index in range(PAIRS_PER_LENGTH):
+            for row in pair("long_add", SEED, index, digits=digits):
+                rows.append({"id": f"stress-{digits:03d}-{index:02d}-{row['condition']}", "digits": digits,
+                             "index": index, **{k: row[k] for k in ("pair_id", "condition", "operands", "result",
+                                                                   "input_maps", "output_map", "shown", "prompt",
+                                                                   "answer")}})
+    return rows

@@ -3,8 +3,7 @@
     main      300 problems x 4 conditions (Chapters 4 and 6)
     io        240 problems at bases 10 and 36 x 7 tasks, and the flipped-table variant (Chapter 5)
     probing   screening set (210 problems) and probing set (1,002 problems), base-10 addition (Chapter 7)
-
-The stress-test problems are generated in ``symarith.stress``.
+    stress    long addition, 5 operand lengths x 50 pairs (Chapter 8; generated in ``symarith.stress``)
 
 Problems are drawn per base from a pool of 240 (20 per operation x operand-length stratum),
 which is put in a fixed stratified order: every consecutive block of 12 problems holds one problem
@@ -21,7 +20,7 @@ import json
 import random
 from pathlib import Path
 
-from symarith import prompts
+from symarith import prompts, stress
 from symarith.notation import (BASES, DIGITS, OPERATIONS, identity, inverse, is_derangement_without_swaps,
                                misreadings, random_digit_mapping, remap, to_base)
 
@@ -240,7 +239,8 @@ def probing_sets() -> dict[str, list[dict]]:
 
 
 def all_sets() -> dict[str, list[dict]]:
-    return {"main": main_set(), "io": io_set(), "io_flipped": io_set(flipped=True), **probing_sets()}
+    return {"main": main_set(), "io": io_set(), "io_flipped": io_set(flipped=True), **probing_sets(),
+            "stress": stress.problem_set()}
 
 
 def write(out: Path) -> None:
