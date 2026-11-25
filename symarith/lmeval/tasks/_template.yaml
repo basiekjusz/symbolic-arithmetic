@@ -1,0 +1,20 @@
+dataset_path: json
+dataset_name: null
+output_type: generate_until
+test_split: train
+num_fewshot: 0
+# Without this, lm-eval's default "\n\n" delimiter becomes a stop string and truncates answers.
+fewshot_delimiter: null
+doc_to_text: prompt
+doc_to_target: answer
+filter_list:
+  - name: boxed
+    filter:
+      - function: boxed_answer
+      - function: take_first
+metric_list:
+  - metric: exact_match
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

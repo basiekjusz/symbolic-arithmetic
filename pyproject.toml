@@ -1,0 +1,33 @@
+[project]
+name = "symarith"
+version = "1.0.0"
+description = "Code for the master's thesis 'The Effect of Symbolic Representation on Arithmetic Reasoning Accuracy in Large Language Models'."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "lm-eval[api]",
+    "huggingface-hub>=0.20",
+    "numpy==2.2.5",
+    "matplotlib==3.10.9",
+    "scikit-learn==1.6.1",
+    "joblib==1.5.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["symarith"]
+
+[tool.uv]
+# The versions every reported run used (lm-eval does not import with transformers 5).
+constraint-dependencies = ["transformers==4.51.3", "datasets==3.6.0", "torch==2.7.0"]
+
+[tool.uv.sources]
+# Unmodified upstream at the commit every reported run used.
+lm-eval = { git = "https://github.com/EleutherAI/lm-evaluation-harness", rev = "d09e03dd14e94a967d3411390961651ffb0dd2f2" }

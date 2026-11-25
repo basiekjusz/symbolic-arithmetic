@@ -1,0 +1,4 @@
+include: _template.yaml
+task: io_flipped
+dataset_kwargs:
+  data_files: data/io_flipped.jsonl

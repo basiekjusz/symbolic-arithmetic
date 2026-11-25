@@ -1,0 +1,4 @@
+include: _template.yaml
+task: screening
+dataset_kwargs:
+  data_files: data/screening.jsonl

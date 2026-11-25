@@ -1,0 +1,342 @@
+{
+  "api": {
+    "base_url": "https://openrouter.ai/api/v1/chat/completions",
+    "token_env": "OPENROUTER_API_KEY"
+  },
+  "generation": {
+    "temperature": 0,
+    "max_tokens": 16384,
+    "timeout": 1800,
+    "concurrency": 20
+  },
+  "experiments": {
+    "main": [
+      "gpt-4o",
+      "gpt-4.1",
+      "gpt-5",
+      "gpt-5.6-sol",
+      "gpt-6.1-sol",
+      "gpt-6.2-sol",
+      "claude-sonnet-5",
+      "claude-sonnet-5.5",
+      "gemini-4-carbon",
+      "qwen4-max",
+      "glm-5.2",
+      "minimax-m3",
+      "deepseek-v3-0324",
+      "deepseek-r1-0528",
+      "deepseek-v4-pro",
+      "gemma-3-27b-it",
+      "qwen3.5-9b"
+    ],
+    "io": [
+      "qwen3.5-9b",
+      "qwen3.5-27b",
+      {
+        "model": "deepseek-v4-pro-deepinfra",
+        "only": "reference_subset"
+      }
+    ],
+    "io_flipped": [
+      "qwen3.5-9b",
+      "qwen3.5-27b"
+    ],
+    "screening": [
+      "qwen3.5-9b-bf16"
+    ],
+    "probing": [
+      "qwen3.5-9b-deepinfra"
+    ]
+  },
+  "models": {
+    "gpt-4o": {
+      "model": "openai/gpt-4o",
+      "request": {
+        "provider": {
+          "order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "gpt-4.1": {
+      "model": "openai/gpt-4.1",
+      "request": {
+        "provider": {
+          "order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "gpt-5": {
+      "model": "openai/gpt-5",
+      "request": {
+        "provider": {
+          "order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "gpt-5.6-sol": {
+      "model": "openai/gpt-5.6-sol",
+      "request": {
+        "provider": {
+          "order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "gpt-6.1-sol": {
+      "model": "openai/gpt-6.1-sol",
+      "request": {
+        "provider": {
+          "order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "model": "openai/gpt-6.2-sol",
+      "request": {
+        "provider": {
+          "order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "claude-sonnet-5": {
+      "model": "anthropic/claude-sonnet-5",
+      "request": {
+        "provider": {
+          "order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "claude-sonnet-5.5": {
+      "model": "anthropic/claude-sonnet-5.5",
+      "request": {
+        "provider": {
+          "order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "gemini-4-carbon": {
+      "model": "google/gemini-4-carbon",
+      "request": {
+        "provider": {
+          "order": [
+            "Google AI Studio"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "qwen4-max": {
+      "model": "qwen/qwen4-max",
+      "request": {
+        "provider": {
+          "order": [
+            "Alibaba"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "glm-5.2": {
+      "model": "z-ai/glm-5.2",
+      "request": {
+        "reasoning": {
+          "enabled": true,
+          "exclude": true
+        },
+        "provider": {
+          "order": [
+            "Z.AI"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "minimax-m3": {
+      "model": "minimax/minimax-m3",
+      "request": {
+        "reasoning": {
+          "enabled": true,
+          "exclude": true
+        },
+        "provider": {
+          "order": [
+            "Minimax"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "deepseek-v4-pro": {
+      "model": "deepseek/deepseek-v4-pro",
+      "request": {
+        "reasoning": {
+          "enabled": true,
+          "exclude": true
+        },
+        "provider": {
+          "order": [
+            "Crusoe"
+          ],
+          "allow_fallbacks": false,
+          "quantizations": [
+            "fp8"
+          ]
+        }
+      }
+    },
+    "deepseek-v3-0324": {
+      "model": "deepseek/deepseek-chat-v3-0324",
+      "request": {
+        "provider": {
+          "order": [
+            "SiliconFlow"
+          ],
+          "allow_fallbacks": false,
+          "quantizations": [
+            "fp8"
+          ]
+        }
+      }
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek/deepseek-r1-0528",
+      "request": {
+        "reasoning": {
+          "enabled": true,
+          "exclude": true
+        },
+        "provider": {
+          "order": [
+            "SiliconFlow"
+          ],
+          "allow_fallbacks": false,
+          "quantizations": [
+            "fp8"
+          ]
+        }
+      }
+    },
+    "gemma-3-27b-it": {
+      "model": "google/gemma-3-27b-it",
+      "request": {
+        "provider": {
+          "order": [
+            "DeepInfra"
+          ],
+          "allow_fallbacks": false,
+          "quantizations": [
+            "fp8"
+          ]
+        }
+      }
+    },
+    "qwen3.5-9b": {
+      "model": "qwen/qwen3.5-9b",
+      "concurrency": 10,
+      "request": {
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "order": [
+            "Parasail"
+          ],
+          "allow_fallbacks": false,
+          "quantizations": [
+            "bf16"
+          ]
+        }
+      }
+    },
+    "qwen3.5-27b": {
+      "model": "qwen/qwen3.5-27b",
+      "concurrency": 10,
+      "request": {
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "order": [
+            "Novita"
+          ],
+          "allow_fallbacks": false,
+          "quantizations": [
+            "bf16"
+          ]
+        }
+      }
+    },
+    "deepseek-v4-pro-deepinfra": {
+      "model": "deepseek/deepseek-v4-pro",
+      "concurrency": 10,
+      "request": {
+        "reasoning": {
+          "enabled": true
+        },
+        "provider": {
+          "order": [
+            "DeepInfra"
+          ],
+          "allow_fallbacks": false,
+          "quantizations": [
+            "fp8"
+          ]
+        }
+      }
+    },
+    "qwen3.5-9b-bf16": {
+      "model": "qwen/qwen3.5-9b",
+      "request": {
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "quantizations": [
+            "bf16"
+          ]
+        }
+      }
+    },
+    "qwen3.5-9b-deepinfra": {
+      "model": "qwen/qwen3.5-9b",
+      "concurrency": 10,
+      "request": {
+        "reasoning": {
+          "enabled": false
+        },
+        "provider": {
+          "order": [
+            "DeepInfra"
+          ],
+          "allow_fallbacks": false,
+          "quantizations": [
+            "bf16"
+          ]
+        }
+      }
+    }
+  }
+}
