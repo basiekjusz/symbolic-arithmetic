@@ -19,7 +19,7 @@ import re
 import statistics
 from collections import Counter, defaultdict
 
-from symarith.analysis.common import RESULTS, RUNS, exact_mcnemar_p, holm, items, pyplot, save, wilson, write
+from symarith.analysis.common import RESULTS, RUNS, exact_mcnemar_p, holm, items, pyplot, wilson, write
 from symarith.extraction import answer as extract
 
 OUT = RESULTS / "stress"

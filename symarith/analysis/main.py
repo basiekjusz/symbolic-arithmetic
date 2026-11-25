@@ -108,7 +108,7 @@ def report(analyses: dict, adjusted: dict) -> str:
         md.append(f"| {title(m)} | " + " | ".join(pct(analyses[m]["by_condition"][c]) for c in CONDITIONS) + " |")
 
     significant = sum(q < ALPHA for q in adjusted.values())
-    md += ["", f"## Paired costs (pp)", "",
+    md += ["", "## Paired costs (pp)", "",
            f"Exact McNemar p; **bold**: significant after Holm over all {len(adjusted)} tests "
            f"({significant} significant).", "",
            "| Model | " + " | ".join(TEST_TITLES[t] for t in TESTS) + " |", "|---|" + "---:|" * 4]
@@ -363,7 +363,7 @@ def plot_timeline(analyses: dict) -> None:
 
 
 def main() -> None:
-    unmatched = json.loads((RUNS / "main" / "unmatched-finish-reasons.json").read_text())
+    unmatched = json.loads((RUNS / "main" / "ambiguous-cut-offs.json").read_text())
     analyses = {m: analyse(m, unmatched.get(m, [])) for m in MAIN_MODELS}
     adjusted = holm_family(analyses)
     OUT.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,5885 @@
+{
+ "correct_check": {
+  "checked": 1200,
+  "mismatched": 0,
+  "examples": []
+ },
+ "composition": [
+  {
+   "model": "GPT-6.1",
+   "condition": "regular",
+   "n": 300,
+   "correct": 299,
+   "excluded": {},
+   "n_wrong": 1,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GPT-6.1",
+   "condition": "operator",
+   "n": 300,
+   "correct": 298,
+   "excluded": {},
+   "n_wrong": 2,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GPT-6.1",
+   "condition": "digit",
+   "n": 300,
+   "correct": 300,
+   "excluded": {},
+   "n_wrong": 0,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": null
+  },
+  {
+   "model": "GPT-6.1",
+   "condition": "both",
+   "n": 300,
+   "correct": 299,
+   "excluded": {},
+   "n_wrong": 1,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GPT-6.1",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 599,
+   "excluded": {},
+   "n_wrong": 1,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GPT-6.1",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 597,
+   "excluded": {},
+   "n_wrong": 3,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 2,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "condition": "regular",
+   "n": 300,
+   "correct": 299,
+   "excluded": {},
+   "n_wrong": 1,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "condition": "operator",
+   "n": 300,
+   "correct": 300,
+   "excluded": {},
+   "n_wrong": 0,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": null
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "condition": "digit",
+   "n": 300,
+   "correct": 298,
+   "excluded": {},
+   "n_wrong": 2,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 2,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.075
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "condition": "both",
+   "n": 300,
+   "correct": 299,
+   "excluded": {},
+   "n_wrong": 1,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 597,
+   "excluded": {},
+   "n_wrong": 3,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 3,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.049999999999999996
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 599,
+   "excluded": {},
+   "n_wrong": 1,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GPT-5.6",
+   "condition": "regular",
+   "n": 300,
+   "correct": 299,
+   "excluded": {},
+   "n_wrong": 1,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GPT-5.6",
+   "condition": "operator",
+   "n": 300,
+   "correct": 294,
+   "excluded": {},
+   "n_wrong": 6,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 4,
+   "procedure": 0,
+   "unexplained": 2,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GPT-5.6",
+   "condition": "digit",
+   "n": 300,
+   "correct": 293,
+   "excluded": {},
+   "n_wrong": 7,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 3,
+   "procedure": 0,
+   "unexplained": 4,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.03571428571428571
+  },
+  {
+   "model": "GPT-5.6",
+   "condition": "both",
+   "n": 300,
+   "correct": 298,
+   "excluded": {},
+   "n_wrong": 2,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.05
+  },
+  {
+   "model": "GPT-5.6",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 591,
+   "excluded": {},
+   "n_wrong": 9,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 4,
+   "procedure": 0,
+   "unexplained": 5,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.03888888888888889
+  },
+  {
+   "model": "GPT-5.6",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 593,
+   "excluded": {},
+   "n_wrong": 7,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 5,
+   "procedure": 0,
+   "unexplained": 2,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "condition": "regular",
+   "n": 300,
+   "correct": 300,
+   "excluded": {},
+   "n_wrong": 0,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": null
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "condition": "operator",
+   "n": 300,
+   "correct": 289,
+   "excluded": {},
+   "n_wrong": 11,
+   "mapping": 11,
+   "overlap": 0,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 11,
+   "operator_backwards_of_mapped": 11,
+   "placebo_mapping": 0.5318181818181817
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "condition": "digit",
+   "n": 300,
+   "correct": 297,
+   "excluded": {},
+   "n_wrong": 3,
+   "mapping": 2,
+   "overlap": 1,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 1,
+   "overlap_backwards": 1,
+   "backwards_of_mapped": 2,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.13333333333333333
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "condition": "both",
+   "n": 300,
+   "correct": 297,
+   "excluded": {},
+   "n_wrong": 3,
+   "mapping": 2,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 1,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 1,
+   "mapping_operator_backwards": 1,
+   "operator_backwards_of_mapped": 1,
+   "placebo_mapping": 0.26666666666666666
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 594,
+   "excluded": {},
+   "n_wrong": 6,
+   "mapping": 4,
+   "overlap": 1,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 2,
+   "overlap_backwards": 1,
+   "backwards_of_mapped": 3,
+   "mapping_operator_backwards": 1,
+   "operator_backwards_of_mapped": 1,
+   "placebo_mapping": 0.19999999999999998
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 589,
+   "excluded": {},
+   "n_wrong": 11,
+   "mapping": 11,
+   "overlap": 0,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 11,
+   "operator_backwards_of_mapped": 11,
+   "placebo_mapping": 0.5318181818181817
+  },
+  {
+   "model": "GPT-5",
+   "condition": "regular",
+   "n": 300,
+   "correct": 299,
+   "excluded": {},
+   "n_wrong": 1,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GPT-5",
+   "condition": "operator",
+   "n": 300,
+   "correct": 287,
+   "excluded": {},
+   "n_wrong": 13,
+   "mapping": 13,
+   "overlap": 0,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 13,
+   "operator_backwards_of_mapped": 13,
+   "placebo_mapping": 0.5346153846153847
+  },
+  {
+   "model": "GPT-5",
+   "condition": "digit",
+   "n": 300,
+   "correct": 297,
+   "excluded": {},
+   "n_wrong": 3,
+   "mapping": 0,
+   "overlap": 2,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 2,
+   "backwards_of_mapped": 2,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.03333333333333333
+  },
+  {
+   "model": "GPT-5",
+   "condition": "both",
+   "n": 300,
+   "correct": 294,
+   "excluded": {},
+   "n_wrong": 6,
+   "mapping": 5,
+   "overlap": 1,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 1,
+   "backwards_of_mapped": 1,
+   "mapping_operator_backwards": 5,
+   "operator_backwards_of_mapped": 5,
+   "placebo_mapping": 0.4666666666666666
+  },
+  {
+   "model": "GPT-5",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 591,
+   "excluded": {},
+   "n_wrong": 9,
+   "mapping": 5,
+   "overlap": 3,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 3,
+   "backwards_of_mapped": 3,
+   "mapping_operator_backwards": 5,
+   "operator_backwards_of_mapped": 5,
+   "placebo_mapping": 0.3222222222222222
+  },
+  {
+   "model": "GPT-5",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 586,
+   "excluded": {},
+   "n_wrong": 14,
+   "mapping": 13,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 13,
+   "operator_backwards_of_mapped": 13,
+   "placebo_mapping": 0.4964285714285715
+  },
+  {
+   "model": "GPT-6.2",
+   "condition": "regular",
+   "n": 300,
+   "correct": 299,
+   "excluded": {},
+   "n_wrong": 1,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GPT-6.2",
+   "condition": "operator",
+   "n": 300,
+   "correct": 295,
+   "excluded": {},
+   "n_wrong": 5,
+   "mapping": 1,
+   "overlap": 0,
+   "slip": 3,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 1,
+   "operator_backwards_of_mapped": 1,
+   "placebo_mapping": 0.11000000000000001
+  },
+  {
+   "model": "GPT-6.2",
+   "condition": "digit",
+   "n": 300,
+   "correct": 293,
+   "excluded": {},
+   "n_wrong": 7,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 5,
+   "procedure": 0,
+   "unexplained": 2,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.014285714285714287
+  },
+  {
+   "model": "GPT-6.2",
+   "condition": "both",
+   "n": 300,
+   "correct": 288,
+   "excluded": {
+    "unboxed": 2
+   },
+   "n_wrong": 10,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 6,
+   "procedure": 0,
+   "unexplained": 4,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.05500000000000001
+  },
+  {
+   "model": "GPT-6.2",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 581,
+   "excluded": {
+    "unboxed": 2
+   },
+   "n_wrong": 17,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 11,
+   "procedure": 0,
+   "unexplained": 6,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.03823529411764706
+  },
+  {
+   "model": "GPT-6.2",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 594,
+   "excluded": {},
+   "n_wrong": 6,
+   "mapping": 1,
+   "overlap": 0,
+   "slip": 4,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 1,
+   "operator_backwards_of_mapped": 1,
+   "placebo_mapping": 0.09166666666666667
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "condition": "regular",
+   "n": 300,
+   "correct": 299,
+   "excluded": {},
+   "n_wrong": 1,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "condition": "operator",
+   "n": 300,
+   "correct": 294,
+   "excluded": {},
+   "n_wrong": 6,
+   "mapping": 5,
+   "overlap": 0,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 5,
+   "operator_backwards_of_mapped": 5,
+   "placebo_mapping": 0.4750000000000001
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "condition": "digit",
+   "n": 300,
+   "correct": 289,
+   "excluded": {},
+   "n_wrong": 11,
+   "mapping": 3,
+   "overlap": 2,
+   "slip": 3,
+   "procedure": 0,
+   "unexplained": 3,
+   "mapping_backwards": 3,
+   "overlap_backwards": 2,
+   "backwards_of_mapped": 5,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.2727272727272727
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "condition": "both",
+   "n": 300,
+   "correct": 261,
+   "excluded": {
+    "unboxed": 2
+   },
+   "n_wrong": 37,
+   "mapping": 19,
+   "overlap": 1,
+   "slip": 13,
+   "procedure": 0,
+   "unexplained": 4,
+   "mapping_backwards": 3,
+   "overlap_backwards": 1,
+   "backwards_of_mapped": 4,
+   "mapping_operator_backwards": 16,
+   "operator_backwards_of_mapped": 16,
+   "placebo_mapping": 0.322972972972973
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 550,
+   "excluded": {
+    "unboxed": 2
+   },
+   "n_wrong": 48,
+   "mapping": 22,
+   "overlap": 3,
+   "slip": 16,
+   "procedure": 0,
+   "unexplained": 7,
+   "mapping_backwards": 6,
+   "overlap_backwards": 3,
+   "backwards_of_mapped": 9,
+   "mapping_operator_backwards": 16,
+   "operator_backwards_of_mapped": 16,
+   "placebo_mapping": 0.31145833333333334
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 593,
+   "excluded": {},
+   "n_wrong": 7,
+   "mapping": 5,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 5,
+   "operator_backwards_of_mapped": 5,
+   "placebo_mapping": 0.4071428571428572
+  },
+  {
+   "model": "GLM 5.2",
+   "condition": "regular",
+   "n": 300,
+   "correct": 299,
+   "excluded": {},
+   "n_wrong": 1,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GLM 5.2",
+   "condition": "operator",
+   "n": 300,
+   "correct": 254,
+   "excluded": {},
+   "n_wrong": 46,
+   "mapping": 43,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 2,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 43,
+   "operator_backwards_of_mapped": 43,
+   "placebo_mapping": 0.5282608695652175
+  },
+  {
+   "model": "GLM 5.2",
+   "condition": "digit",
+   "n": 300,
+   "correct": 272,
+   "excluded": {
+    "truncated": 2,
+    "invalid": 1
+   },
+   "n_wrong": 25,
+   "mapping": 9,
+   "overlap": 8,
+   "slip": 3,
+   "procedure": 0,
+   "unexplained": 5,
+   "mapping_backwards": 9,
+   "overlap_backwards": 8,
+   "backwards_of_mapped": 17,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.13599999999999998
+  },
+  {
+   "model": "GLM 5.2",
+   "condition": "both",
+   "n": 300,
+   "correct": 266,
+   "excluded": {
+    "invalid": 1,
+    "truncated": 6
+   },
+   "n_wrong": 27,
+   "mapping": 18,
+   "overlap": 5,
+   "slip": 2,
+   "procedure": 0,
+   "unexplained": 2,
+   "mapping_backwards": 10,
+   "overlap_backwards": 4,
+   "backwards_of_mapped": 14,
+   "mapping_operator_backwards": 7,
+   "operator_backwards_of_mapped": 7,
+   "placebo_mapping": 0.2722222222222222
+  },
+  {
+   "model": "GLM 5.2",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 538,
+   "excluded": {
+    "truncated": 8,
+    "invalid": 2
+   },
+   "n_wrong": 52,
+   "mapping": 27,
+   "overlap": 13,
+   "slip": 5,
+   "procedure": 0,
+   "unexplained": 7,
+   "mapping_backwards": 19,
+   "overlap_backwards": 12,
+   "backwards_of_mapped": 31,
+   "mapping_operator_backwards": 7,
+   "operator_backwards_of_mapped": 7,
+   "placebo_mapping": 0.2067307692307692
+  },
+  {
+   "model": "GLM 5.2",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 553,
+   "excluded": {},
+   "n_wrong": 47,
+   "mapping": 43,
+   "overlap": 0,
+   "slip": 2,
+   "procedure": 0,
+   "unexplained": 2,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 43,
+   "operator_backwards_of_mapped": 43,
+   "placebo_mapping": 0.5170212765957447
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "condition": "regular",
+   "n": 300,
+   "correct": 288,
+   "excluded": {
+    "truncated": 1,
+    "invalid": 1
+   },
+   "n_wrong": 10,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 4,
+   "procedure": 0,
+   "unexplained": 6,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "condition": "operator",
+   "n": 300,
+   "correct": 273,
+   "excluded": {
+    "invalid": 1
+   },
+   "n_wrong": 26,
+   "mapping": 17,
+   "overlap": 0,
+   "slip": 4,
+   "procedure": 0,
+   "unexplained": 5,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 16,
+   "operator_backwards_of_mapped": 16,
+   "placebo_mapping": 0.3807692307692309
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "condition": "digit",
+   "n": 300,
+   "correct": 277,
+   "excluded": {
+    "invalid": 1
+   },
+   "n_wrong": 22,
+   "mapping": 14,
+   "overlap": 2,
+   "slip": 3,
+   "procedure": 0,
+   "unexplained": 3,
+   "mapping_backwards": 14,
+   "overlap_backwards": 2,
+   "backwards_of_mapped": 16,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.02727272727272727
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "condition": "both",
+   "n": 300,
+   "correct": 244,
+   "excluded": {
+    "unboxed": 1
+   },
+   "n_wrong": 55,
+   "mapping": 46,
+   "overlap": 1,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 8,
+   "mapping_backwards": 9,
+   "overlap_backwards": 1,
+   "backwards_of_mapped": 10,
+   "mapping_operator_backwards": 35,
+   "operator_backwards_of_mapped": 35,
+   "placebo_mapping": 0.361818181818182
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 521,
+   "excluded": {
+    "invalid": 1,
+    "unboxed": 1
+   },
+   "n_wrong": 77,
+   "mapping": 60,
+   "overlap": 3,
+   "slip": 3,
+   "procedure": 0,
+   "unexplained": 11,
+   "mapping_backwards": 23,
+   "overlap_backwards": 3,
+   "backwards_of_mapped": 26,
+   "mapping_operator_backwards": 35,
+   "operator_backwards_of_mapped": 35,
+   "placebo_mapping": 0.2662337662337663
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 561,
+   "excluded": {
+    "truncated": 1,
+    "invalid": 2
+   },
+   "n_wrong": 36,
+   "mapping": 17,
+   "overlap": 0,
+   "slip": 8,
+   "procedure": 0,
+   "unexplained": 11,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 16,
+   "operator_backwards_of_mapped": 16,
+   "placebo_mapping": 0.27500000000000013
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "condition": "regular",
+   "n": 300,
+   "correct": 295,
+   "excluded": {
+    "invalid": 1
+   },
+   "n_wrong": 4,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 3,
+   "procedure": 0,
+   "unexplained": 1,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "condition": "operator",
+   "n": 300,
+   "correct": 271,
+   "excluded": {
+    "invalid": 2
+   },
+   "n_wrong": 27,
+   "mapping": 24,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 2,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 24,
+   "operator_backwards_of_mapped": 24,
+   "placebo_mapping": 0.5481481481481482
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "condition": "digit",
+   "n": 300,
+   "correct": 237,
+   "excluded": {
+    "invalid": 26
+   },
+   "n_wrong": 37,
+   "mapping": 10,
+   "overlap": 6,
+   "slip": 12,
+   "procedure": 0,
+   "unexplained": 9,
+   "mapping_backwards": 10,
+   "overlap_backwards": 6,
+   "backwards_of_mapped": 16,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.07432432432432431
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "condition": "both",
+   "n": 300,
+   "correct": 234,
+   "excluded": {
+    "invalid": 27
+   },
+   "n_wrong": 39,
+   "mapping": 19,
+   "overlap": 5,
+   "slip": 10,
+   "procedure": 0,
+   "unexplained": 5,
+   "mapping_backwards": 11,
+   "overlap_backwards": 4,
+   "backwards_of_mapped": 15,
+   "mapping_operator_backwards": 5,
+   "operator_backwards_of_mapped": 6,
+   "placebo_mapping": 0.16538461538461538
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 471,
+   "excluded": {
+    "invalid": 53
+   },
+   "n_wrong": 76,
+   "mapping": 29,
+   "overlap": 11,
+   "slip": 22,
+   "procedure": 0,
+   "unexplained": 14,
+   "mapping_backwards": 21,
+   "overlap_backwards": 10,
+   "backwards_of_mapped": 31,
+   "mapping_operator_backwards": 5,
+   "operator_backwards_of_mapped": 6,
+   "placebo_mapping": 0.12105263157894736
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 566,
+   "excluded": {
+    "invalid": 3
+   },
+   "n_wrong": 31,
+   "mapping": 24,
+   "overlap": 0,
+   "slip": 4,
+   "procedure": 0,
+   "unexplained": 3,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 24,
+   "operator_backwards_of_mapped": 24,
+   "placebo_mapping": 0.4774193548387096
+  },
+  {
+   "model": "Qwen4 Max",
+   "condition": "regular",
+   "n": 300,
+   "correct": 300,
+   "excluded": {},
+   "n_wrong": 0,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 0,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": null
+  },
+  {
+   "model": "Qwen4 Max",
+   "condition": "operator",
+   "n": 300,
+   "correct": 164,
+   "excluded": {
+    "unboxed": 1
+   },
+   "n_wrong": 135,
+   "mapping": 123,
+   "overlap": 2,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 10,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 120,
+   "operator_backwards_of_mapped": 122,
+   "placebo_mapping": 0.566296296296296
+  },
+  {
+   "model": "Qwen4 Max",
+   "condition": "digit",
+   "n": 300,
+   "correct": 259,
+   "excluded": {},
+   "n_wrong": 41,
+   "mapping": 14,
+   "overlap": 7,
+   "slip": 14,
+   "procedure": 0,
+   "unexplained": 6,
+   "mapping_backwards": 14,
+   "overlap_backwards": 6,
+   "backwards_of_mapped": 20,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.09146341463414631
+  },
+  {
+   "model": "Qwen4 Max",
+   "condition": "both",
+   "n": 300,
+   "correct": 201,
+   "excluded": {
+    "unboxed": 1
+   },
+   "n_wrong": 98,
+   "mapping": 69,
+   "overlap": 6,
+   "slip": 10,
+   "procedure": 0,
+   "unexplained": 13,
+   "mapping_backwards": 3,
+   "overlap_backwards": 4,
+   "backwards_of_mapped": 7,
+   "mapping_operator_backwards": 62,
+   "operator_backwards_of_mapped": 63,
+   "placebo_mapping": 0.39846938775510216
+  },
+  {
+   "model": "Qwen4 Max",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 460,
+   "excluded": {
+    "unboxed": 1
+   },
+   "n_wrong": 139,
+   "mapping": 83,
+   "overlap": 13,
+   "slip": 24,
+   "procedure": 0,
+   "unexplained": 19,
+   "mapping_backwards": 17,
+   "overlap_backwards": 10,
+   "backwards_of_mapped": 27,
+   "mapping_operator_backwards": 62,
+   "operator_backwards_of_mapped": 63,
+   "placebo_mapping": 0.3079136690647483
+  },
+  {
+   "model": "Qwen4 Max",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 464,
+   "excluded": {
+    "unboxed": 1
+   },
+   "n_wrong": 135,
+   "mapping": 123,
+   "overlap": 2,
+   "slip": 0,
+   "procedure": 0,
+   "unexplained": 10,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 120,
+   "operator_backwards_of_mapped": 122,
+   "placebo_mapping": 0.566296296296296
+  },
+  {
+   "model": "MiniMax M3",
+   "condition": "regular",
+   "n": 300,
+   "correct": 264,
+   "excluded": {
+    "invalid": 1
+   },
+   "n_wrong": 35,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 25,
+   "procedure": 3,
+   "unexplained": 7,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "MiniMax M3",
+   "condition": "operator",
+   "n": 300,
+   "correct": 164,
+   "excluded": {
+    "unboxed": 1,
+    "truncated": 1
+   },
+   "n_wrong": 134,
+   "mapping": 86,
+   "overlap": 2,
+   "slip": 16,
+   "procedure": 2,
+   "unexplained": 28,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 85,
+   "operator_backwards_of_mapped": 86,
+   "placebo_mapping": 0.37873134328358204
+  },
+  {
+   "model": "MiniMax M3",
+   "condition": "digit",
+   "n": 300,
+   "correct": 167,
+   "excluded": {
+    "unboxed": 5,
+    "invalid": 1
+   },
+   "n_wrong": 127,
+   "mapping": 32,
+   "overlap": 20,
+   "slip": 26,
+   "procedure": 1,
+   "unexplained": 48,
+   "mapping_backwards": 32,
+   "overlap_backwards": 20,
+   "backwards_of_mapped": 52,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0964566929133859
+  },
+  {
+   "model": "MiniMax M3",
+   "condition": "both",
+   "n": 300,
+   "correct": 104,
+   "excluded": {
+    "unboxed": 4,
+    "invalid": 4
+   },
+   "n_wrong": 188,
+   "mapping": 78,
+   "overlap": 7,
+   "slip": 9,
+   "procedure": 1,
+   "unexplained": 93,
+   "mapping_backwards": 39,
+   "overlap_backwards": 7,
+   "backwards_of_mapped": 46,
+   "mapping_operator_backwards": 38,
+   "operator_backwards_of_mapped": 38,
+   "placebo_mapping": 0.1393617021276596
+  },
+  {
+   "model": "MiniMax M3",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 271,
+   "excluded": {
+    "unboxed": 9,
+    "invalid": 5
+   },
+   "n_wrong": 315,
+   "mapping": 110,
+   "overlap": 27,
+   "slip": 35,
+   "procedure": 2,
+   "unexplained": 141,
+   "mapping_backwards": 71,
+   "overlap_backwards": 27,
+   "backwards_of_mapped": 98,
+   "mapping_operator_backwards": 38,
+   "operator_backwards_of_mapped": 38,
+   "placebo_mapping": 0.12206349206349207
+  },
+  {
+   "model": "MiniMax M3",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 428,
+   "excluded": {
+    "invalid": 1,
+    "unboxed": 1,
+    "truncated": 1
+   },
+   "n_wrong": 169,
+   "mapping": 86,
+   "overlap": 2,
+   "slip": 41,
+   "procedure": 5,
+   "unexplained": 35,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 85,
+   "operator_backwards_of_mapped": 86,
+   "placebo_mapping": 0.30029585798816566
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "condition": "regular",
+   "n": 300,
+   "correct": 266,
+   "excluded": {
+    "unboxed": 2
+   },
+   "n_wrong": 32,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 10,
+   "procedure": 0,
+   "unexplained": 22,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "condition": "operator",
+   "n": 300,
+   "correct": 196,
+   "excluded": {
+    "invalid": 1,
+    "truncated": 1
+   },
+   "n_wrong": 102,
+   "mapping": 93,
+   "overlap": 2,
+   "slip": 2,
+   "procedure": 0,
+   "unexplained": 5,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 83,
+   "operator_backwards_of_mapped": 84,
+   "placebo_mapping": 0.5465686274509803
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "condition": "digit",
+   "n": 300,
+   "correct": 142,
+   "excluded": {
+    "unboxed": 1
+   },
+   "n_wrong": 157,
+   "mapping": 104,
+   "overlap": 24,
+   "slip": 4,
+   "procedure": 0,
+   "unexplained": 25,
+   "mapping_backwards": 102,
+   "overlap_backwards": 23,
+   "backwards_of_mapped": 125,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.06847133757961785
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "condition": "both",
+   "n": 300,
+   "correct": 87,
+   "excluded": {
+    "unboxed": 1
+   },
+   "n_wrong": 212,
+   "mapping": 128,
+   "overlap": 15,
+   "slip": 7,
+   "procedure": 0,
+   "unexplained": 62,
+   "mapping_backwards": 90,
+   "overlap_backwards": 13,
+   "backwards_of_mapped": 103,
+   "mapping_operator_backwards": 33,
+   "operator_backwards_of_mapped": 33,
+   "placebo_mapping": 0.13867924528301892
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 229,
+   "excluded": {
+    "unboxed": 2
+   },
+   "n_wrong": 369,
+   "mapping": 232,
+   "overlap": 39,
+   "slip": 11,
+   "procedure": 0,
+   "unexplained": 87,
+   "mapping_backwards": 192,
+   "overlap_backwards": 36,
+   "backwards_of_mapped": 228,
+   "mapping_operator_backwards": 33,
+   "operator_backwards_of_mapped": 33,
+   "placebo_mapping": 0.10880758807588081
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 462,
+   "excluded": {
+    "unboxed": 2,
+    "invalid": 1,
+    "truncated": 1
+   },
+   "n_wrong": 134,
+   "mapping": 93,
+   "overlap": 2,
+   "slip": 12,
+   "procedure": 0,
+   "unexplained": 27,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 83,
+   "operator_backwards_of_mapped": 84,
+   "placebo_mapping": 0.416044776119403
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "condition": "regular",
+   "n": 300,
+   "correct": 267,
+   "excluded": {
+    "truncated": 1
+   },
+   "n_wrong": 32,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 16,
+   "procedure": 0,
+   "unexplained": 16,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "condition": "operator",
+   "n": 300,
+   "correct": 141,
+   "excluded": {
+    "truncated": 1
+   },
+   "n_wrong": 158,
+   "mapping": 104,
+   "overlap": 1,
+   "slip": 12,
+   "procedure": 0,
+   "unexplained": 41,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 92,
+   "operator_backwards_of_mapped": 93,
+   "placebo_mapping": 0.364873417721519
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "condition": "digit",
+   "n": 300,
+   "correct": 88,
+   "excluded": {
+    "unboxed": 2,
+    "invalid": 1
+   },
+   "n_wrong": 209,
+   "mapping": 89,
+   "overlap": 10,
+   "slip": 15,
+   "procedure": 3,
+   "unexplained": 92,
+   "mapping_backwards": 85,
+   "overlap_backwards": 10,
+   "backwards_of_mapped": 95,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0454545454545455
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "condition": "both",
+   "n": 300,
+   "correct": 42,
+   "excluded": {
+    "unboxed": 2,
+    "truncated": 3,
+    "invalid": 2
+   },
+   "n_wrong": 251,
+   "mapping": 102,
+   "overlap": 12,
+   "slip": 5,
+   "procedure": 0,
+   "unexplained": 132,
+   "mapping_backwards": 43,
+   "overlap_backwards": 9,
+   "backwards_of_mapped": 52,
+   "mapping_operator_backwards": 45,
+   "operator_backwards_of_mapped": 47,
+   "placebo_mapping": 0.151394422310757
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 130,
+   "excluded": {
+    "unboxed": 4,
+    "invalid": 3,
+    "truncated": 3
+   },
+   "n_wrong": 460,
+   "mapping": 191,
+   "overlap": 22,
+   "slip": 20,
+   "procedure": 3,
+   "unexplained": 224,
+   "mapping_backwards": 128,
+   "overlap_backwards": 19,
+   "backwards_of_mapped": 147,
+   "mapping_operator_backwards": 45,
+   "operator_backwards_of_mapped": 47,
+   "placebo_mapping": 0.10326086956521739
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 408,
+   "excluded": {
+    "truncated": 2
+   },
+   "n_wrong": 190,
+   "mapping": 104,
+   "overlap": 1,
+   "slip": 28,
+   "procedure": 0,
+   "unexplained": 57,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 92,
+   "operator_backwards_of_mapped": 93,
+   "placebo_mapping": 0.3034210526315789
+  },
+  {
+   "model": "GPT-4.1",
+   "condition": "regular",
+   "n": 300,
+   "correct": 203,
+   "excluded": {},
+   "n_wrong": 97,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 21,
+   "procedure": 0,
+   "unexplained": 76,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GPT-4.1",
+   "condition": "operator",
+   "n": 300,
+   "correct": 114,
+   "excluded": {
+    "unboxed": 19
+   },
+   "n_wrong": 167,
+   "mapping": 98,
+   "overlap": 3,
+   "slip": 10,
+   "procedure": 0,
+   "unexplained": 56,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 95,
+   "operator_backwards_of_mapped": 98,
+   "placebo_mapping": 0.3275449101796407
+  },
+  {
+   "model": "GPT-4.1",
+   "condition": "digit",
+   "n": 300,
+   "correct": 32,
+   "excluded": {
+    "unboxed": 7,
+    "invalid": 3
+   },
+   "n_wrong": 258,
+   "mapping": 108,
+   "overlap": 21,
+   "slip": 6,
+   "procedure": 2,
+   "unexplained": 121,
+   "mapping_backwards": 105,
+   "overlap_backwards": 19,
+   "backwards_of_mapped": 124,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.04224806201550391
+  },
+  {
+   "model": "GPT-4.1",
+   "condition": "both",
+   "n": 300,
+   "correct": 16,
+   "excluded": {
+    "unboxed": 11,
+    "invalid": 3,
+    "truncated": 1
+   },
+   "n_wrong": 269,
+   "mapping": 117,
+   "overlap": 8,
+   "slip": 6,
+   "procedure": 1,
+   "unexplained": 137,
+   "mapping_backwards": 74,
+   "overlap_backwards": 7,
+   "backwards_of_mapped": 81,
+   "mapping_operator_backwards": 35,
+   "operator_backwards_of_mapped": 36,
+   "placebo_mapping": 0.10334572490706326
+  },
+  {
+   "model": "GPT-4.1",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 48,
+   "excluded": {
+    "unboxed": 18,
+    "invalid": 6,
+    "truncated": 1
+   },
+   "n_wrong": 527,
+   "mapping": 225,
+   "overlap": 29,
+   "slip": 12,
+   "procedure": 3,
+   "unexplained": 258,
+   "mapping_backwards": 179,
+   "overlap_backwards": 26,
+   "backwards_of_mapped": 205,
+   "mapping_operator_backwards": 35,
+   "operator_backwards_of_mapped": 36,
+   "placebo_mapping": 0.07343453510436437
+  },
+  {
+   "model": "GPT-4.1",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 317,
+   "excluded": {
+    "unboxed": 19
+   },
+   "n_wrong": 264,
+   "mapping": 98,
+   "overlap": 3,
+   "slip": 31,
+   "procedure": 0,
+   "unexplained": 132,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 95,
+   "operator_backwards_of_mapped": 98,
+   "placebo_mapping": 0.2071969696969697
+  },
+  {
+   "model": "GPT-4o",
+   "condition": "regular",
+   "n": 300,
+   "correct": 169,
+   "excluded": {
+    "unboxed": 1
+   },
+   "n_wrong": 130,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 26,
+   "procedure": 0,
+   "unexplained": 104,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "GPT-4o",
+   "condition": "operator",
+   "n": 300,
+   "correct": 70,
+   "excluded": {
+    "unboxed": 9,
+    "invalid": 3
+   },
+   "n_wrong": 218,
+   "mapping": 84,
+   "overlap": 2,
+   "slip": 13,
+   "procedure": 0,
+   "unexplained": 119,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 81,
+   "operator_backwards_of_mapped": 83,
+   "placebo_mapping": 0.22178899082568812
+  },
+  {
+   "model": "GPT-4o",
+   "condition": "digit",
+   "n": 300,
+   "correct": 2,
+   "excluded": {
+    "unboxed": 3
+   },
+   "n_wrong": 295,
+   "mapping": 92,
+   "overlap": 6,
+   "slip": 10,
+   "procedure": 0,
+   "unexplained": 187,
+   "mapping_backwards": 90,
+   "overlap_backwards": 5,
+   "backwards_of_mapped": 95,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.035254237288135586
+  },
+  {
+   "model": "GPT-4o",
+   "condition": "both",
+   "n": 300,
+   "correct": 1,
+   "excluded": {
+    "unboxed": 4,
+    "invalid": 4
+   },
+   "n_wrong": 291,
+   "mapping": 91,
+   "overlap": 2,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 197,
+   "mapping_backwards": 65,
+   "overlap_backwards": 2,
+   "backwards_of_mapped": 67,
+   "mapping_operator_backwards": 17,
+   "operator_backwards_of_mapped": 17,
+   "placebo_mapping": 0.07319587628865978
+  },
+  {
+   "model": "GPT-4o",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 3,
+   "excluded": {
+    "unboxed": 7,
+    "invalid": 4
+   },
+   "n_wrong": 586,
+   "mapping": 183,
+   "overlap": 8,
+   "slip": 11,
+   "procedure": 0,
+   "unexplained": 384,
+   "mapping_backwards": 155,
+   "overlap_backwards": 7,
+   "backwards_of_mapped": 162,
+   "mapping_operator_backwards": 17,
+   "operator_backwards_of_mapped": 17,
+   "placebo_mapping": 0.05409556313993176
+  },
+  {
+   "model": "GPT-4o",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 239,
+   "excluded": {
+    "unboxed": 10,
+    "invalid": 3
+   },
+   "n_wrong": 348,
+   "mapping": 84,
+   "overlap": 2,
+   "slip": 39,
+   "procedure": 0,
+   "unexplained": 223,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 81,
+   "operator_backwards_of_mapped": 83,
+   "placebo_mapping": 0.13893678160919543
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "condition": "regular",
+   "n": 300,
+   "correct": 129,
+   "excluded": {
+    "invalid": 11,
+    "truncated": 7,
+    "unboxed": 1
+   },
+   "n_wrong": 152,
+   "mapping": 0,
+   "overlap": 0,
+   "slip": 23,
+   "procedure": 0,
+   "unexplained": 129,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.0
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "condition": "operator",
+   "n": 300,
+   "correct": 2,
+   "excluded": {
+    "unboxed": 11,
+    "truncated": 12,
+    "invalid": 4
+   },
+   "n_wrong": 271,
+   "mapping": 119,
+   "overlap": 3,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 148,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 41,
+   "operator_backwards_of_mapped": 42,
+   "placebo_mapping": 0.24963099630996313
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "condition": "digit",
+   "n": 300,
+   "correct": 1,
+   "excluded": {
+    "unboxed": 8,
+    "truncated": 10
+   },
+   "n_wrong": 281,
+   "mapping": 64,
+   "overlap": 5,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 211,
+   "mapping_backwards": 38,
+   "overlap_backwards": 1,
+   "backwards_of_mapped": 39,
+   "mapping_operator_backwards": 0,
+   "operator_backwards_of_mapped": 0,
+   "placebo_mapping": 0.03256227758007119
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "condition": "both",
+   "n": 300,
+   "correct": 0,
+   "excluded": {
+    "unboxed": 7,
+    "truncated": 12,
+    "invalid": 10
+   },
+   "n_wrong": 271,
+   "mapping": 87,
+   "overlap": 0,
+   "slip": 1,
+   "procedure": 0,
+   "unexplained": 183,
+   "mapping_backwards": 41,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 41,
+   "mapping_operator_backwards": 3,
+   "operator_backwards_of_mapped": 3,
+   "placebo_mapping": 0.06476014760147603
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "condition": "digit-remapped",
+   "n": 600,
+   "correct": 1,
+   "excluded": {
+    "unboxed": 15,
+    "truncated": 22,
+    "invalid": 10
+   },
+   "n_wrong": 552,
+   "mapping": 151,
+   "overlap": 5,
+   "slip": 2,
+   "procedure": 0,
+   "unexplained": 394,
+   "mapping_backwards": 79,
+   "overlap_backwards": 1,
+   "backwards_of_mapped": 80,
+   "mapping_operator_backwards": 3,
+   "operator_backwards_of_mapped": 3,
+   "placebo_mapping": 0.04836956521739134
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "condition": "no digit remapping",
+   "n": 600,
+   "correct": 131,
+   "excluded": {
+    "invalid": 15,
+    "truncated": 19,
+    "unboxed": 12
+   },
+   "n_wrong": 423,
+   "mapping": 119,
+   "overlap": 3,
+   "slip": 24,
+   "procedure": 0,
+   "unexplained": 277,
+   "mapping_backwards": 0,
+   "overlap_backwards": 0,
+   "backwards_of_mapped": 0,
+   "mapping_operator_backwards": 41,
+   "operator_backwards_of_mapped": 42,
+   "placebo_mapping": 0.1599290780141844
+  }
+ ],
+ "h1": [
+  {
+   "model": "GPT-6.1",
+   "n_wrong": 1,
+   "tested": false,
+   "excess": {
+    "n_wrong": 1,
+    "real": 0.0,
+    "placebo": 0.0,
+    "excess": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "pass": null
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "n_wrong": 3,
+   "tested": false,
+   "excess": {
+    "n_wrong": 3,
+    "real": 0.0,
+    "placebo": 0.049999999999999996,
+    "excess": -0.049999999999999996,
+    "ci": [
+     -0.15,
+     0.0
+    ]
+   },
+   "pass": null
+  },
+  {
+   "model": "GPT-5.6",
+   "n_wrong": 9,
+   "tested": false,
+   "excess": {
+    "n_wrong": 9,
+    "real": 0.0,
+    "placebo": 0.03888888888888889,
+    "excess": -0.03888888888888889,
+    "ci": [
+     -0.0611111111111111,
+     -0.01666666666666667
+    ]
+   },
+   "pass": null
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "n_wrong": 6,
+   "tested": false,
+   "excess": {
+    "n_wrong": 6,
+    "real": 0.5,
+    "placebo": 0.075,
+    "excess": 0.425,
+    "ci": [
+     0.125,
+     0.7250000000000001
+    ]
+   },
+   "pass": null
+  },
+  {
+   "model": "GPT-5",
+   "n_wrong": 9,
+   "tested": false,
+   "excess": {
+    "n_wrong": 9,
+    "real": 0.3333333333333333,
+    "placebo": 0.01666666666666667,
+    "excess": 0.31666666666666665,
+    "ci": [
+     0.10555555555555556,
+     0.6333333333333333
+    ]
+   },
+   "pass": null
+  },
+  {
+   "model": "GPT-6.2",
+   "n_wrong": 17,
+   "tested": false,
+   "excess": {
+    "n_wrong": 17,
+    "real": 0.0,
+    "placebo": 0.03823529411764706,
+    "excess": -0.03823529411764706,
+    "ci": [
+     -0.07187500000000001,
+     -0.013888888888888888
+    ]
+   },
+   "pass": null
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "n_wrong": 48,
+   "tested": true,
+   "excess": {
+    "n_wrong": 48,
+    "real": 0.1875,
+    "placebo": 0.11979166666666669,
+    "excess": 0.06770833333333334,
+    "ci": [
+     -0.024468085106382983,
+     0.18260869565217389
+    ]
+   },
+   "pass": false
+  },
+  {
+   "model": "GLM 5.2",
+   "n_wrong": 52,
+   "tested": true,
+   "excess": {
+    "n_wrong": 52,
+    "real": 0.5961538461538461,
+    "placebo": 0.10288461538461532,
+    "excess": 0.4932692307692305,
+    "ci": [
+     0.36122448979591837,
+     0.6109090909090905
+    ]
+   },
+   "pass": true
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "n_wrong": 77,
+   "tested": true,
+   "excess": {
+    "n_wrong": 77,
+    "real": 0.33766233766233766,
+    "placebo": 0.015584415584415586,
+    "excess": 0.322077922077922,
+    "ci": [
+     0.21933333333333332,
+     0.4262820512820512
+    ]
+   },
+   "pass": true
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "n_wrong": 76,
+   "tested": true,
+   "excess": {
+    "n_wrong": 76,
+    "real": 0.40789473684210525,
+    "placebo": 0.057236842105263155,
+    "excess": 0.35065789473684206,
+    "ci": [
+     0.23851351351351344,
+     0.46812499999999996
+    ]
+   },
+   "pass": true
+  },
+  {
+   "model": "Qwen4 Max",
+   "n_wrong": 139,
+   "tested": true,
+   "excess": {
+    "n_wrong": 139,
+    "real": 0.19424460431654678,
+    "placebo": 0.041366906474820136,
+    "excess": 0.15287769784172656,
+    "ci": [
+     0.09928057553956834,
+     0.21195652173913038
+    ]
+   },
+   "pass": true
+  },
+  {
+   "model": "MiniMax M3",
+   "n_wrong": 315,
+   "tested": true,
+   "excess": {
+    "n_wrong": 315,
+    "real": 0.3111111111111111,
+    "placebo": 0.05412698412698418,
+    "excess": 0.2569841269841272,
+    "ci": [
+     0.2057926829268294,
+     0.3070032573289905
+    ]
+   },
+   "pass": true
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "n_wrong": 369,
+   "tested": true,
+   "excess": {
+    "n_wrong": 369,
+    "real": 0.6178861788617886,
+    "placebo": 0.043766937669376726,
+    "excess": 0.5741192411924115,
+    "ci": [
+     0.522837837837838,
+     0.620107238605898
+    ]
+   },
+   "pass": true
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "n_wrong": 460,
+   "tested": true,
+   "excess": {
+    "n_wrong": 460,
+    "real": 0.31956521739130433,
+    "placebo": 0.030434782608695674,
+    "excess": 0.28913043478260875,
+    "ci": [
+     0.24739130434782614,
+     0.33094736842105255
+    ]
+   },
+   "pass": true
+  },
+  {
+   "model": "GPT-4.1",
+   "n_wrong": 527,
+   "tested": true,
+   "excess": {
+    "n_wrong": 527,
+    "real": 0.3889943074003795,
+    "placebo": 0.02912713472485771,
+    "excess": 0.35986717267552165,
+    "ci": [
+     0.31590476190476213,
+     0.40391061452513954
+    ]
+   },
+   "pass": true
+  },
+  {
+   "model": "GPT-4o",
+   "n_wrong": 586,
+   "tested": true,
+   "excess": {
+    "n_wrong": 586,
+    "real": 0.2764505119453925,
+    "placebo": 0.022696245733788423,
+    "excess": 0.25375426621160413,
+    "ci": [
+     0.21508620689655183,
+     0.29613402061855665
+    ]
+   },
+   "pass": true
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "n_wrong": 552,
+   "tested": true,
+   "excess": {
+    "n_wrong": 552,
+    "real": 0.14492753623188406,
+    "placebo": 0.017753623188405794,
+    "excess": 0.1271739130434783,
+    "ci": [
+     0.0940630797773655,
+     0.15919642857142863
+    ]
+   },
+   "pass": true
+  }
+ ],
+ "h2": {
+  "per_model": [
+   {
+    "model": "GPT-6.1",
+    "accuracy": 0.9983333333333333,
+    "n_wrong": 1,
+    "n_wrong_addsub": 0,
+    "primary": {
+     "n": 1,
+     "share": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "upper": {
+     "n": 1,
+     "share": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "primary_addsub": {
+     "n": 0,
+     "share": null,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "upper_addsub": {
+     "n": 0,
+     "share": null,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "model": "Gemini 4 Carbon",
+    "accuracy": 0.995,
+    "n_wrong": 3,
+    "n_wrong_addsub": 1,
+    "primary": {
+     "n": 3,
+     "share": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "upper": {
+     "n": 3,
+     "share": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "primary_addsub": {
+     "n": 1,
+     "share": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "upper_addsub": {
+     "n": 1,
+     "share": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "model": "GPT-5.6",
+    "accuracy": 0.985,
+    "n_wrong": 9,
+    "n_wrong_addsub": 5,
+    "primary": {
+     "n": 9,
+     "share": 0.4444444444444444,
+     "ci": [
+      0.1111111111111111,
+      0.7777777777777778
+     ]
+    },
+    "upper": {
+     "n": 9,
+     "share": 0.4444444444444444,
+     "ci": [
+      0.1111111111111111,
+      0.7777777777777778
+     ]
+    },
+    "primary_addsub": {
+     "n": 5,
+     "share": 0.4,
+     "ci": [
+      0.0,
+      0.8
+     ]
+    },
+    "upper_addsub": {
+     "n": 5,
+     "share": 0.4,
+     "ci": [
+      0.0,
+      0.8
+     ]
+    }
+   },
+   {
+    "model": "DeepSeek V4 Pro",
+    "accuracy": 0.99,
+    "n_wrong": 6,
+    "n_wrong_addsub": 5,
+    "primary": {
+     "n": 6,
+     "share": 0.16666666666666666,
+     "ci": [
+      0.0,
+      0.5
+     ]
+    },
+    "upper": {
+     "n": 6,
+     "share": 0.3333333333333333,
+     "ci": [
+      0.0,
+      0.6666666666666666
+     ]
+    },
+    "primary_addsub": {
+     "n": 5,
+     "share": 0.2,
+     "ci": [
+      0.0,
+      0.6
+     ]
+    },
+    "upper_addsub": {
+     "n": 5,
+     "share": 0.4,
+     "ci": [
+      0.0,
+      0.8
+     ]
+    }
+   },
+   {
+    "model": "GPT-5",
+    "accuracy": 0.985,
+    "n_wrong": 9,
+    "n_wrong_addsub": 4,
+    "primary": {
+     "n": 9,
+     "share": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "upper": {
+     "n": 9,
+     "share": 0.3333333333333333,
+     "ci": [
+      0.1111111111111111,
+      0.6666666666666666
+     ]
+    },
+    "primary_addsub": {
+     "n": 4,
+     "share": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "upper_addsub": {
+     "n": 4,
+     "share": 0.75,
+     "ci": [
+      0.25,
+      1.0
+     ]
+    }
+   },
+   {
+    "model": "GPT-6.2",
+    "accuracy": 0.9683333333333334,
+    "n_wrong": 17,
+    "n_wrong_addsub": 4,
+    "primary": {
+     "n": 17,
+     "share": 0.6470588235294118,
+     "ci": [
+      0.375,
+      0.8823529411764706
+     ]
+    },
+    "upper": {
+     "n": 17,
+     "share": 0.6470588235294118,
+     "ci": [
+      0.35294117647058826,
+      0.8823529411764706
+     ]
+    },
+    "primary_addsub": {
+     "n": 4,
+     "share": 0.75,
+     "ci": [
+      0.25,
+      1.0
+     ]
+    },
+    "upper_addsub": {
+     "n": 4,
+     "share": 0.75,
+     "ci": [
+      0.25,
+      1.0
+     ]
+    }
+   },
+   {
+    "model": "Claude Sonnet 5.5",
+    "accuracy": 0.9166666666666666,
+    "n_wrong": 48,
+    "n_wrong_addsub": 23,
+    "primary": {
+     "n": 48,
+     "share": 0.3333333333333333,
+     "ci": [
+      0.2,
+      0.47058823529411764
+     ]
+    },
+    "upper": {
+     "n": 48,
+     "share": 0.3958333333333333,
+     "ci": [
+      0.2549019607843137,
+      0.5510204081632653
+     ]
+    },
+    "primary_addsub": {
+     "n": 23,
+     "share": 0.34782608695652173,
+     "ci": [
+      0.13636363636363635,
+      0.5652173913043478
+     ]
+    },
+    "upper_addsub": {
+     "n": 23,
+     "share": 0.34782608695652173,
+     "ci": [
+      0.14285714285714285,
+      0.5652173913043478
+     ]
+    }
+   },
+   {
+    "model": "GLM 5.2",
+    "accuracy": 0.8966666666666666,
+    "n_wrong": 52,
+    "n_wrong_addsub": 36,
+    "primary": {
+     "n": 52,
+     "share": 0.09615384615384616,
+     "ci": [
+      0.019230769230769232,
+      0.18518518518518517
+     ]
+    },
+    "upper": {
+     "n": 52,
+     "share": 0.34615384615384615,
+     "ci": [
+      0.22,
+      0.48148148148148145
+     ]
+    },
+    "primary_addsub": {
+     "n": 36,
+     "share": 0.1111111111111111,
+     "ci": [
+      0.02631578947368421,
+      0.22857142857142856
+     ]
+    },
+    "upper_addsub": {
+     "n": 36,
+     "share": 0.4444444444444444,
+     "ci": [
+      0.2777777777777778,
+      0.6
+     ]
+    }
+   },
+   {
+    "model": "DeepSeek R1-0528",
+    "accuracy": 0.8683333333333333,
+    "n_wrong": 77,
+    "n_wrong_addsub": 46,
+    "primary": {
+     "n": 77,
+     "share": 0.03896103896103896,
+     "ci": [
+      0.0,
+      0.0875
+     ]
+    },
+    "upper": {
+     "n": 77,
+     "share": 0.07792207792207792,
+     "ci": [
+      0.025974025974025976,
+      0.14102564102564102
+     ]
+    },
+    "primary_addsub": {
+     "n": 46,
+     "share": 0.043478260869565216,
+     "ci": [
+      0.0,
+      0.1111111111111111
+     ]
+    },
+    "upper_addsub": {
+     "n": 46,
+     "share": 0.10869565217391304,
+     "ci": [
+      0.022222222222222223,
+      0.2
+     ]
+    }
+   },
+   {
+    "model": "Claude Sonnet 5",
+    "accuracy": 0.785,
+    "n_wrong": 76,
+    "n_wrong_addsub": 48,
+    "primary": {
+     "n": 76,
+     "share": 0.2894736842105263,
+     "ci": [
+      0.18181818181818182,
+      0.4
+     ]
+    },
+    "upper": {
+     "n": 76,
+     "share": 0.4342105263157895,
+     "ci": [
+      0.32,
+      0.5584415584415584
+     ]
+    },
+    "primary_addsub": {
+     "n": 48,
+     "share": 0.3125,
+     "ci": [
+      0.16666666666666666,
+      0.4583333333333333
+     ]
+    },
+    "upper_addsub": {
+     "n": 48,
+     "share": 0.5416666666666666,
+     "ci": [
+      0.3877551020408163,
+      0.7021276595744681
+     ]
+    }
+   },
+   {
+    "model": "Qwen4 Max",
+    "accuracy": 0.7666666666666667,
+    "n_wrong": 139,
+    "n_wrong_addsub": 67,
+    "primary": {
+     "n": 139,
+     "share": 0.17266187050359713,
+     "ci": [
+      0.10948905109489052,
+      0.24305555555555555
+     ]
+    },
+    "upper": {
+     "n": 139,
+     "share": 0.26618705035971224,
+     "ci": [
+      0.19117647058823528,
+      0.3422818791946309
+     ]
+    },
+    "primary_addsub": {
+     "n": 67,
+     "share": 0.16417910447761194,
+     "ci": [
+      0.07692307692307693,
+      0.265625
+     ]
+    },
+    "upper_addsub": {
+     "n": 67,
+     "share": 0.3283582089552239,
+     "ci": [
+      0.2153846153846154,
+      0.44776119402985076
+     ]
+    }
+   },
+   {
+    "model": "MiniMax M3",
+    "accuracy": 0.45166666666666666,
+    "n_wrong": 315,
+    "n_wrong_addsub": 163,
+    "primary": {
+     "n": 315,
+     "share": 0.1111111111111111,
+     "ci": [
+      0.07643312101910828,
+      0.1464968152866242
+     ]
+    },
+    "upper": {
+     "n": 315,
+     "share": 0.19682539682539682,
+     "ci": [
+      0.15673981191222572,
+      0.24126984126984127
+     ]
+    },
+    "primary_addsub": {
+     "n": 163,
+     "share": 0.08588957055214724,
+     "ci": [
+      0.047058823529411764,
+      0.12962962962962962
+     ]
+    },
+    "upper_addsub": {
+     "n": 163,
+     "share": 0.2331288343558282,
+     "ci": [
+      0.17391304347826086,
+      0.2994011976047904
+     ]
+    }
+   },
+   {
+    "model": "DeepSeek V3-0324",
+    "accuracy": 0.38166666666666665,
+    "n_wrong": 369,
+    "n_wrong_addsub": 177,
+    "primary": {
+     "n": 369,
+     "share": 0.02981029810298103,
+     "ci": [
+      0.0136986301369863,
+      0.0481283422459893
+     ]
+    },
+    "upper": {
+     "n": 369,
+     "share": 0.13550135501355012,
+     "ci": [
+      0.10106382978723404,
+      0.17142857142857143
+     ]
+    },
+    "primary_addsub": {
+     "n": 177,
+     "share": 0.03389830508474576,
+     "ci": [
+      0.011049723756906077,
+      0.06321839080459771
+     ]
+    },
+    "upper_addsub": {
+     "n": 177,
+     "share": 0.1977401129943503,
+     "ci": [
+      0.1404494382022472,
+      0.2596685082872928
+     ]
+    }
+   },
+   {
+    "model": "Qwen3.5-9B",
+    "accuracy": 0.21666666666666667,
+    "n_wrong": 460,
+    "n_wrong_addsub": 220,
+    "primary": {
+     "n": 460,
+     "share": 0.043478260869565216,
+     "ci": [
+      0.02575107296137339,
+      0.06359649122807018
+     ]
+    },
+    "upper": {
+     "n": 460,
+     "share": 0.09130434782608696,
+     "ci": [
+      0.06593406593406594,
+      0.11963882618510158
+     ]
+    },
+    "primary_addsub": {
+     "n": 220,
+     "share": 0.04090909090909091,
+     "ci": [
+      0.01809954751131222,
+      0.06818181818181818
+     ]
+    },
+    "upper_addsub": {
+     "n": 220,
+     "share": 0.1318181818181818,
+     "ci": [
+      0.09049773755656108,
+      0.17727272727272728
+     ]
+    }
+   },
+   {
+    "model": "GPT-4.1",
+    "accuracy": 0.08,
+    "n_wrong": 527,
+    "n_wrong_addsub": 255,
+    "primary": {
+     "n": 527,
+     "share": 0.022770398481973434,
+     "ci": [
+      0.011152416356877323,
+      0.03766478342749529
+     ]
+    },
+    "upper": {
+     "n": 527,
+     "share": 0.0777988614800759,
+     "ci": [
+      0.055970149253731345,
+      0.10436432637571158
+     ]
+    },
+    "primary_addsub": {
+     "n": 255,
+     "share": 0.00784313725490196,
+     "ci": [
+      0.0,
+      0.02
+     ]
+    },
+    "upper_addsub": {
+     "n": 255,
+     "share": 0.10588235294117647,
+     "ci": [
+      0.06827309236947791,
+      0.14728682170542637
+     ]
+    }
+   },
+   {
+    "model": "GPT-4o",
+    "accuracy": 0.005,
+    "n_wrong": 586,
+    "n_wrong_addsub": 292,
+    "primary": {
+     "n": 586,
+     "share": 0.01877133105802048,
+     "ci": [
+      0.008503401360544218,
+      0.032423208191126277
+     ]
+    },
+    "upper": {
+     "n": 586,
+     "share": 0.032423208191126277,
+     "ci": [
+      0.018803418803418803,
+      0.04745762711864407
+     ]
+    },
+    "primary_addsub": {
+     "n": 292,
+     "share": 0.0273972602739726,
+     "ci": [
+      0.010169491525423728,
+      0.051194539249146756
+     ]
+    },
+    "upper_addsub": {
+     "n": 292,
+     "share": 0.04452054794520548,
+     "ci": [
+      0.020833333333333332,
+      0.07142857142857142
+     ]
+    }
+   },
+   {
+    "model": "Gemma 3 27B IT",
+    "accuracy": 0.0016666666666666668,
+    "n_wrong": 552,
+    "n_wrong_addsub": 284,
+    "primary": {
+     "n": 552,
+     "share": 0.0036231884057971015,
+     "ci": [
+      0.0,
+      0.009124087591240875
+     ]
+    },
+    "upper": {
+     "n": 552,
+     "share": 0.012681159420289856,
+     "ci": [
+      0.0037243947858473,
+      0.023214285714285715
+     ]
+    },
+    "primary_addsub": {
+     "n": 284,
+     "share": 0.007042253521126761,
+     "ci": [
+      0.0,
+      0.017793594306049824
+     ]
+    },
+    "upper_addsub": {
+     "n": 284,
+     "share": 0.02464788732394366,
+     "ci": [
+      0.0071174377224199285,
+      0.04316546762589928
+     ]
+    }
+   }
+  ],
+  "tests": {
+   "primary": {
+    "rho": 0.65,
+    "p_one_sided": 0.03328097442680776,
+    "n": 9
+   },
+   "upper": {
+    "rho": 0.6666666666666666,
+    "p_one_sided": 0.029444995590828926,
+    "n": 9
+   },
+   "primary_addsub": {
+    "rho": 0.8,
+    "p_one_sided": 0.00691413139329806,
+    "n": 9
+   },
+   "upper_addsub": {
+    "rho": 0.65,
+    "p_one_sided": 0.03328097442680776,
+    "n": 9
+   }
+  }
+ },
+ "h3": [
+  {
+   "model": "GPT-6.1",
+   "n_wrong": 1,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 1,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 1,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 1,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 1,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 1,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "base": {
+     "n_wrong": 1,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "backwards reading (any)",
+   "pass": null
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "n_wrong": 3,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 3,
+     "real": 0.0,
+     "placebo": 0.049999999999999996,
+     "excess": -0.049999999999999996,
+     "ci": [
+      -0.15,
+      0.0
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 3,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 3,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 3,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 3,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "base": {
+     "n_wrong": 3,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "decode=none",
+   "pass": null
+  },
+  {
+   "model": "GPT-5.6",
+   "n_wrong": 9,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 9,
+     "real": 0.0,
+     "placebo": 0.03888888888888889,
+     "excess": -0.03888888888888889,
+     "ci": [
+      -0.0611111111111111,
+      -0.01666666666666667
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 9,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 9,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 9,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 9,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "base": {
+     "n_wrong": 9,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "decode=none",
+   "pass": null
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "n_wrong": 6,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 6,
+     "real": 0.5,
+     "placebo": 0.075,
+     "excess": 0.425,
+     "ci": [
+      0.125,
+      0.7583333333333333
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 6,
+     "real": 0.0,
+     "placebo": 0.008333333333333333,
+     "excess": -0.008333333333333333,
+     "ci": [
+      -0.025000000000000005,
+      0.0
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 6,
+     "real": 0.16666666666666666,
+     "placebo": 0.03333333333333333,
+     "excess": 0.13333333333333333,
+     "ci": [
+      -0.07500000000000001,
+      0.4916666666666667
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 6,
+     "real": 0.0,
+     "placebo": 0.041666666666666664,
+     "excess": -0.041666666666666664,
+     "ci": [
+      -0.125,
+      0.0
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 6,
+     "real": 0.16666666666666666,
+     "placebo": 0.041666666666666664,
+     "excess": 0.125,
+     "ci": [
+      0.0,
+      0.375
+     ]
+    },
+    "base": {
+     "n_wrong": 6,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "backwards reading (any)",
+   "pass": null
+  },
+  {
+   "model": "GPT-5",
+   "n_wrong": 9,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 9,
+     "real": 0.3333333333333333,
+     "placebo": 0.01666666666666667,
+     "excess": 0.31666666666666665,
+     "ci": [
+      0.10555555555555556,
+      0.6333333333333333
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 9,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 9,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 9,
+     "real": 0.0,
+     "placebo": 0.14444444444444443,
+     "excess": -0.14444444444444443,
+     "ci": [
+      -0.23888888888888882,
+      -0.061111111111111116
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 9,
+     "real": 0.5555555555555556,
+     "placebo": 0.11666666666666667,
+     "excess": 0.4388888888888889,
+     "ci": [
+      0.1722222222222222,
+      0.6888888888888889
+     ]
+    },
+    "base": {
+     "n_wrong": 9,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "operator=backwards",
+   "pass": null
+  },
+  {
+   "model": "GPT-6.2",
+   "n_wrong": 17,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 17,
+     "real": 0.0,
+     "placebo": 0.03823529411764706,
+     "excess": -0.03823529411764706,
+     "ci": [
+      -0.07187500000000001,
+      -0.013157894736842105
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 17,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 17,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 17,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 17,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "base": {
+     "n_wrong": 17,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "decode=none",
+   "pass": null
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "n_wrong": 48,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 48,
+     "real": 0.1875,
+     "placebo": 0.11979166666666669,
+     "excess": 0.06770833333333334,
+     "ci": [
+      -0.025510204081632654,
+      0.178125
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 48,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 48,
+     "real": 0.0,
+     "placebo": 0.0062499999999999995,
+     "excess": -0.0062499999999999995,
+     "ci": [
+      -0.012,
+      -0.0010638297872340426
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 48,
+     "real": 0.0,
+     "placebo": 0.08333333333333333,
+     "excess": -0.08333333333333333,
+     "ci": [
+      -0.125,
+      -0.044
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 48,
+     "real": 0.3333333333333333,
+     "placebo": 0.07083333333333332,
+     "excess": 0.26249999999999996,
+     "ci": [
+      0.15612244897959185,
+      0.37872340425531914
+     ]
+    },
+    "base": {
+     "n_wrong": 48,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "operator=backwards",
+   "pass": null
+  },
+  {
+   "model": "GLM 5.2",
+   "n_wrong": 52,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 52,
+     "real": 0.5961538461538461,
+     "placebo": 0.10288461538461532,
+     "excess": 0.4932692307692305,
+     "ci": [
+      0.3627450980392156,
+      0.6182692307692309
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 52,
+     "real": 0.0,
+     "placebo": 0.0038461538461538464,
+     "excess": -0.0038461538461538464,
+     "ci": [
+      -0.008823529411764707,
+      0.0
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 52,
+     "real": 0.0,
+     "placebo": 0.011538461538461537,
+     "excess": -0.011538461538461537,
+     "ci": [
+      -0.02075471698113208,
+      -0.0038461538461538464
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 52,
+     "real": 0.019230769230769232,
+     "placebo": 0.03653846153846154,
+     "excess": -0.017307692307692305,
+     "ci": [
+      -0.05490196078431371,
+      0.033
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 52,
+     "real": 0.17307692307692307,
+     "placebo": 0.035576923076923075,
+     "excess": 0.1375,
+     "ci": [
+      0.05392156862745099,
+      0.2339622641509434
+     ]
+    },
+    "base": {
+     "n_wrong": 52,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "backwards reading (any)",
+   "pass": true
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "n_wrong": 77,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 77,
+     "real": 0.33766233766233766,
+     "placebo": 0.015584415584415586,
+     "excess": 0.322077922077922,
+     "ci": [
+      0.22249999999999998,
+      0.42368421052631583
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 77,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 77,
+     "real": 0.012987012987012988,
+     "placebo": 0.0019480519480519483,
+     "excess": 0.011038961038961037,
+     "ci": [
+      -0.003896103896103896,
+      0.03866666666666667
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 77,
+     "real": 0.025974025974025976,
+     "placebo": 0.10324675324675324,
+     "excess": -0.07727272727272726,
+     "ci": [
+      -0.1131578947368421,
+      -0.03525641025641025
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 77,
+     "real": 0.4805194805194805,
+     "placebo": 0.09285714285714289,
+     "excess": 0.3876623376623377,
+     "ci": [
+      0.2921052631578947,
+      0.4868421052631578
+     ]
+    },
+    "base": {
+     "n_wrong": 77,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "operator=backwards",
+   "pass": false
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "n_wrong": 76,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 76,
+     "real": 0.40789473684210525,
+     "placebo": 0.057236842105263155,
+     "excess": 0.35065789473684206,
+     "ci": [
+      0.23765432098765432,
+      0.47333333333333316
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 76,
+     "real": 0.0,
+     "placebo": 0.0019736842105263163,
+     "excess": -0.0019736842105263163,
+     "ci": [
+      -0.006338028169014086,
+      0.0
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 76,
+     "real": 0.0,
+     "placebo": 0.019736842105263164,
+     "excess": -0.019736842105263164,
+     "ci": [
+      -0.033974358974358965,
+      -0.008333333333333333
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 76,
+     "real": 0.039473684210526314,
+     "placebo": 0.024999999999999998,
+     "excess": 0.014473684210526317,
+     "ci": [
+      -0.018309859154929574,
+      0.05810810810810812
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 76,
+     "real": 0.07894736842105263,
+     "placebo": 0.021710526315789475,
+     "excess": 0.05723684210526316,
+     "ci": [
+      0.01038961038961039,
+      0.11066666666666668
+     ]
+    },
+    "base": {
+     "n_wrong": 76,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "backwards reading (any)",
+   "pass": true
+  },
+  {
+   "model": "Qwen4 Max",
+   "n_wrong": 139,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 139,
+     "real": 0.19424460431654678,
+     "placebo": 0.041366906474820136,
+     "excess": 0.15287769784172656,
+     "ci": [
+      0.0974820143884892,
+      0.2111510791366906
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 139,
+     "real": 0.014388489208633094,
+     "placebo": 0.0017985611510791368,
+     "excess": 0.012589928057553957,
+     "ci": [
+      -0.0017985611510791368,
+      0.03357664233576642
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 139,
+     "real": 0.014388489208633094,
+     "placebo": 0.009712230215827341,
+     "excess": 0.004676258992805755,
+     "ci": [
+      -0.010810810810810811,
+      0.025735294117647058
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 139,
+     "real": 0.02877697841726619,
+     "placebo": 0.10287769784172662,
+     "excess": -0.07410071942446045,
+     "ci": [
+      -0.10474452554744523,
+      -0.04064748201438849
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 139,
+     "real": 0.45323741007194246,
+     "placebo": 0.10503597122302159,
+     "excess": 0.34820143884892085,
+     "ci": [
+      0.2850694444444444,
+      0.4123134328358209
+     ]
+    },
+    "base": {
+     "n_wrong": 139,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "operator=backwards",
+   "pass": false
+  },
+  {
+   "model": "MiniMax M3",
+   "n_wrong": 315,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 315,
+     "real": 0.3111111111111111,
+     "placebo": 0.05412698412698418,
+     "excess": 0.2569841269841272,
+     "ci": [
+      0.2101666666666667,
+      0.3061538461538463
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 315,
+     "real": 0.006349206349206349,
+     "placebo": 0.00253968253968254,
+     "excess": 0.0038095238095238095,
+     "ci": [
+      -0.0034161490683229817,
+      0.0139937106918239
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 315,
+     "real": 0.015873015873015872,
+     "placebo": 0.011269841269841267,
+     "excess": 0.004603174603174602,
+     "ci": [
+      -0.00761904761904762,
+      0.019426751592356694
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 315,
+     "real": 0.0031746031746031746,
+     "placebo": 0.025396825396825397,
+     "excess": -0.022222222222222227,
+     "ci": [
+      -0.032,
+      -0.012939297124600641
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 315,
+     "real": 0.1365079365079365,
+     "placebo": 0.025396825396825397,
+     "excess": 0.11111111111111113,
+     "ci": [
+      0.08193146417445482,
+      0.14642857142857146
+     ]
+    },
+    "base": {
+     "n_wrong": 315,
+     "real": 0.0031746031746031746,
+     "placebo": 0.0031746031746031746,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "backwards reading (any)",
+   "pass": true
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "n_wrong": 369,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 369,
+     "real": 0.6178861788617886,
+     "placebo": 0.043766937669376726,
+     "excess": 0.5741192411924115,
+     "ci": [
+      0.5267904509283818,
+      0.6245308310991955
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 369,
+     "real": 0.0027100271002710027,
+     "placebo": 0.0032520325203252037,
+     "excess": -0.0005420054200542008,
+     "ci": [
+      -0.0053867403314917135,
+      0.006557377049180328
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 369,
+     "real": 0.013550135501355014,
+     "placebo": 0.011111111111111108,
+     "excess": 0.0024390243902438994,
+     "ci": [
+      -0.008815789473684207,
+      0.015512465373961224
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 369,
+     "real": 0.008130081300813009,
+     "placebo": 0.023441734417344175,
+     "excess": -0.015311653116531166,
+     "ci": [
+      -0.025706214689265535,
+      -0.004621848739495797
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 369,
+     "real": 0.13821138211382114,
+     "placebo": 0.02289972899728997,
+     "excess": 0.11531165311653113,
+     "ci": [
+      0.08712737127371271,
+      0.14687499999999998
+     ]
+    },
+    "base": {
+     "n_wrong": 369,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "backwards reading (any)",
+   "pass": true
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "n_wrong": 460,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 460,
+     "real": 0.31956521739130433,
+     "placebo": 0.030434782608695674,
+     "excess": 0.28913043478260875,
+     "ci": [
+      0.24874476987447702,
+      0.33276955602537
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 460,
+     "real": 0.008695652173913044,
+     "placebo": 0.0022826086956521745,
+     "excess": 0.006413043478260869,
+     "ci": [
+      -0.0008714596949891073,
+      0.015343347639484979
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 460,
+     "real": 0.008695652173913044,
+     "placebo": 0.007065217391304347,
+     "excess": 0.0016304347826086962,
+     "ci": [
+      -0.005831533477321815,
+      0.010615711252653929
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 460,
+     "real": 0.02391304347826087,
+     "placebo": 0.027934782608695658,
+     "excess": -0.004021739130434783,
+     "ci": [
+      -0.017429193899782137,
+      0.010000000000000002
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 460,
+     "real": 0.14782608695652175,
+     "placebo": 0.027282608695652175,
+     "excess": 0.12054347826086956,
+     "ci": [
+      0.09369658119658117,
+      0.14925053533190571
+     ]
+    },
+    "base": {
+     "n_wrong": 460,
+     "real": 0.006521739130434782,
+     "placebo": 0.006521739130434782,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "backwards reading (any)",
+   "pass": true
+  },
+  {
+   "model": "GPT-4.1",
+   "n_wrong": 527,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 527,
+     "real": 0.3889943074003795,
+     "placebo": 0.02912713472485771,
+     "excess": 0.35986717267552165,
+     "ci": [
+      0.3145283018867925,
+      0.4065714285714287
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 527,
+     "real": 0.017077798861480076,
+     "placebo": 0.0035104364326375725,
+     "excess": 0.013567362428842508,
+     "ci": [
+      0.00320754716981132,
+      0.02481481481481481
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 527,
+     "real": 0.0056925996204933585,
+     "placebo": 0.011005692599620488,
+     "excess": -0.0053130929791271354,
+     "ci": [
+      -0.012162162162162158,
+      0.002495201535508636
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 527,
+     "real": 0.017077798861480076,
+     "placebo": 0.015275142314990513,
+     "excess": 0.0018026565464895638,
+     "ci": [
+      -0.009276437847866421,
+      0.014339622641509436
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 527,
+     "real": 0.13851992409867173,
+     "placebo": 0.01679316888045541,
+     "excess": 0.1217267552182163,
+     "ci": [
+      0.09675196850393702,
+      0.14811676082862524
+     ]
+    },
+    "base": {
+     "n_wrong": 527,
+     "real": 0.0056925996204933585,
+     "placebo": 0.0056925996204933585,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "backwards reading (any)",
+   "pass": true
+  },
+  {
+   "model": "GPT-4o",
+   "n_wrong": 586,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 586,
+     "real": 0.2764505119453925,
+     "placebo": 0.022696245733788423,
+     "excess": 0.25375426621160413,
+     "ci": [
+      0.21247877758913417,
+      0.2960344827586207
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 586,
+     "real": 0.006825938566552901,
+     "placebo": 0.004607508532423209,
+     "excess": 0.002218430034129692,
+     "ci": [
+      -0.003424657534246576,
+      0.009778911564625854
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 586,
+     "real": 0.011945392491467578,
+     "placebo": 0.010750853242320807,
+     "excess": 0.0011945392491467554,
+     "ci": [
+      -0.0070578231292517,
+      0.010238907849829351
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 586,
+     "real": 0.017064846416382253,
+     "placebo": 0.010324232081911263,
+     "excess": 0.006740614334470987,
+     "ci": [
+      -0.002449324324324325,
+      0.017118644067796604
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 586,
+     "real": 0.09385665529010238,
+     "placebo": 0.011774744027303755,
+     "excess": 0.08208191126279865,
+     "ci": [
+      0.06235194585448394,
+      0.10266323024054984
+     ]
+    },
+    "base": {
+     "n_wrong": 586,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "backwards reading (any)",
+   "pass": true
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "n_wrong": 552,
+   "families": {
+    "backwards reading (any)": {
+     "n_wrong": 552,
+     "real": 0.14492753623188406,
+     "placebo": 0.017753623188405794,
+     "excess": 0.1271739130434783,
+     "ci": [
+      0.0951612903225807,
+      0.16069469835466188
+     ]
+    },
+    "decode=none": {
+     "n_wrong": 552,
+     "real": 0.09239130434782608,
+     "placebo": 0.005706521739130434,
+     "excess": 0.08668478260869569,
+     "ci": [
+      0.062499999999999986,
+      0.11127012522361361
+     ]
+    },
+    "encode=none/backwards": {
+     "n_wrong": 552,
+     "real": 0.02355072463768116,
+     "placebo": 0.010960144927536216,
+     "excess": 0.01259057971014493,
+     "ci": [
+      0.0003642987249544597,
+      0.026043557168784013
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 552,
+     "real": 0.1105072463768116,
+     "placebo": 0.01204710144927536,
+     "excess": 0.09846014492753626,
+     "ci": [
+      0.07661870503597122,
+      0.1215827338129497
+     ]
+    },
+    "operator=backwards": {
+     "n_wrong": 552,
+     "real": 0.034420289855072464,
+     "placebo": 0.009148550724637678,
+     "excess": 0.025271739130434772,
+     "ci": [
+      0.010573476702508966,
+      0.04135687732342006
+     ]
+    },
+    "base": {
+     "n_wrong": 552,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "largest": "backwards reading (any)",
+   "pass": true
+  }
+ ],
+ "h4": [
+  {
+   "model": "GPT-6.1",
+   "n_wrong": 2,
+   "tested": false,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 2,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 2,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "pass": null
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "n_wrong": 0,
+   "tested": false,
+   "families": {},
+   "pass": null
+  },
+  {
+   "model": "GPT-5.6",
+   "n_wrong": 6,
+   "tested": false,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 6,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 6,
+     "real": 0.0,
+     "placebo": 0.0,
+     "excess": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "pass": null
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "n_wrong": 11,
+   "tested": false,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 11,
+     "real": 1.0,
+     "placebo": 0.17272727272727273,
+     "excess": 0.8272727272727273,
+     "ci": [
+      0.7863636363636363,
+      0.8636363636363636
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 11,
+     "real": 0.0,
+     "placebo": 0.23636363636363636,
+     "excess": -0.23636363636363636,
+     "ci": [
+      -0.3090909090909091,
+      -0.17272727272727273
+     ]
+    }
+   },
+   "pass": null
+  },
+  {
+   "model": "GPT-5",
+   "n_wrong": 13,
+   "tested": false,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 13,
+     "real": 1.0,
+     "placebo": 0.18076923076923082,
+     "excess": 0.8192307692307694,
+     "ci": [
+      0.7769230769230769,
+      0.8576923076923079
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 13,
+     "real": 0.0,
+     "placebo": 0.25384615384615383,
+     "excess": -0.25384615384615383,
+     "ci": [
+      -0.3076923076923077,
+      -0.19230769230769232
+     ]
+    }
+   },
+   "pass": null
+  },
+  {
+   "model": "GPT-6.2",
+   "n_wrong": 5,
+   "tested": false,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 5,
+     "real": 0.2,
+     "placebo": 0.03,
+     "excess": 0.16999999999999998,
+     "ci": [
+      0.0,
+      0.51
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 5,
+     "real": 0.0,
+     "placebo": 0.04,
+     "excess": -0.04,
+     "ci": [
+      -0.12000000000000002,
+      0.0
+     ]
+    }
+   },
+   "pass": null
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "n_wrong": 6,
+   "tested": false,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 6,
+     "real": 0.8333333333333334,
+     "placebo": 0.20000000000000004,
+     "excess": 0.6333333333333333,
+     "ci": [
+      0.375,
+      0.8250000000000001
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 6,
+     "real": 0.0,
+     "placebo": 0.16666666666666666,
+     "excess": -0.16666666666666666,
+     "ci": [
+      -0.225,
+      -0.09166666666666667
+     ]
+    }
+   },
+   "pass": null
+  },
+  {
+   "model": "GLM 5.2",
+   "n_wrong": 46,
+   "tested": true,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 46,
+     "real": 0.9347826086956522,
+     "placebo": 0.216304347826087,
+     "excess": 0.7184782608695653,
+     "ci": [
+      0.6521739130434783,
+      0.7728260869565219
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 46,
+     "real": 0.0,
+     "placebo": 0.20108695652173916,
+     "excess": -0.20108695652173916,
+     "ci": [
+      -0.2326086956521739,
+      -0.17065217391304346
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "n_wrong": 26,
+   "tested": true,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 26,
+     "real": 0.6153846153846154,
+     "placebo": 0.16153846153846155,
+     "excess": 0.4538461538461538,
+     "ci": [
+      0.2961538461538461,
+      0.6
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 26,
+     "real": 0.038461538461538464,
+     "placebo": 0.1346153846153846,
+     "excess": -0.09615384615384616,
+     "ci": [
+      -0.16730769230769232,
+      -0.00384615384615384
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "n_wrong": 27,
+   "tested": true,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 27,
+     "real": 0.8888888888888888,
+     "placebo": 0.20740740740740743,
+     "excess": 0.6814814814814816,
+     "ci": [
+      0.5666666666666667,
+      0.7740740740740739
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 27,
+     "real": 0.0,
+     "placebo": 0.21481481481481485,
+     "excess": -0.21481481481481485,
+     "ci": [
+      -0.25740740740740736,
+      -0.17407407407407405
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "model": "Qwen4 Max",
+   "n_wrong": 135,
+   "tested": true,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 135,
+     "real": 0.9037037037037037,
+     "placebo": 0.2288888888888888,
+     "excess": 0.6748148148148145,
+     "ci": [
+      0.6196296296296298,
+      0.7229629629629629
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 135,
+     "real": 0.022222222222222223,
+     "placebo": 0.23148148148148148,
+     "excess": -0.20925925925925928,
+     "ci": [
+      -0.2370370370370371,
+      -0.17629629629629623
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "model": "MiniMax M3",
+   "n_wrong": 134,
+   "tested": true,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 134,
+     "real": 0.6417910447761194,
+     "placebo": 0.14962686567164177,
+     "excess": 0.4921641791044775,
+     "ci": [
+      0.4242537313432836,
+      0.5604477611940301
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 134,
+     "real": 0.007462686567164179,
+     "placebo": 0.14962686567164174,
+     "excess": -0.14216417910447757,
+     "ci": [
+      -0.16753731343283584,
+      -0.11529850746268651
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "n_wrong": 102,
+   "tested": true,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 102,
+     "real": 0.8235294117647058,
+     "placebo": 0.22401960784313726,
+     "excess": 0.5995098039215684,
+     "ci": [
+      0.5308823529411765,
+      0.666176470588235
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 102,
+     "real": 0.09803921568627451,
+     "placebo": 0.21421568627450968,
+     "excess": -0.11617647058823527,
+     "ci": [
+      -0.17009803921568634,
+      -0.05539215686274511
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "n_wrong": 158,
+   "tested": true,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 158,
+     "real": 0.5886075949367089,
+     "placebo": 0.14936708860759493,
+     "excess": 0.4392405063291139,
+     "ci": [
+      0.37594936708860766,
+      0.5053797468354428
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 158,
+     "real": 0.0759493670886076,
+     "placebo": 0.13955696202531648,
+     "excess": -0.06360759493670883,
+     "ci": [
+      -0.104746835443038,
+      -0.02088607594936709
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "model": "GPT-4.1",
+   "n_wrong": 167,
+   "tested": true,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 167,
+     "real": 0.5868263473053892,
+     "placebo": 0.1317365269461078,
+     "excess": 0.45508982035928136,
+     "ci": [
+      0.39191616766467074,
+      0.512275449101796
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 167,
+     "real": 0.017964071856287425,
+     "placebo": 0.1281437125748503,
+     "excess": -0.11017964071856284,
+     "ci": [
+      -0.1347305389221556,
+      -0.08532934131736529
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "model": "GPT-4o",
+   "n_wrong": 218,
+   "tested": true,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 218,
+     "real": 0.38073394495412843,
+     "placebo": 0.09288990825688075,
+     "excess": 0.2878440366972477,
+     "ci": [
+      0.23922018348623844,
+      0.33555045871559636
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 218,
+     "real": 0.013761467889908258,
+     "placebo": 0.08532110091743123,
+     "excess": -0.07155963302752294,
+     "ci": [
+      -0.09288990825688072,
+      -0.04793577981651376
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "n_wrong": 271,
+   "tested": true,
+   "families": {
+    "operator=backwards": {
+     "n_wrong": 271,
+     "real": 0.15498154981549817,
+     "placebo": 0.10147601476014755,
+     "excess": 0.05350553505535057,
+     "ci": [
+      0.014944649446494464,
+      0.09483394833948336
+     ]
+    },
+    "operator=none": {
+     "n_wrong": 271,
+     "real": 0.2915129151291513,
+     "placebo": 0.09464944649446493,
+     "excess": 0.19686346863468632,
+     "ci": [
+      0.15092250922509232,
+      0.24391143911439123
+     ]
+    }
+   },
+   "pass": true
+  }
+ ],
+ "overlap": [
+  {
+   "model": "Gemini 4 Carbon",
+   "n_near_miss": 3,
+   "real": 0.0,
+   "placebo": 0.049999999999999996,
+   "excess": -0.049999999999999996,
+   "ci": [
+    -0.15,
+    0.0
+   ]
+  },
+  {
+   "model": "panel (without floor cases)",
+   "n_near_miss": 331,
+   "real": 0.4954682779456193,
+   "placebo": 0.14969788519637467,
+   "excess": 0.34577039274924487,
+   "ci": [
+    0.28726993865030664,
+    0.4011290322580646
+   ]
+  },
+  {
+   "model": "GPT-5.6",
+   "n_near_miss": 4,
+   "real": 0.0,
+   "placebo": 0.025,
+   "excess": -0.025,
+   "ci": [
+    -0.05,
+    0.0
+   ]
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "n_near_miss": 2,
+   "real": 0.5,
+   "placebo": 0.075,
+   "excess": 0.425,
+   "ci": [
+    0.0,
+    0.85
+   ]
+  },
+  {
+   "model": "GPT-5",
+   "n_near_miss": 3,
+   "real": 1.0,
+   "placebo": 0.05000000000000001,
+   "excess": 0.9499999999999998,
+   "ci": [
+    0.9499999999999998,
+    0.9499999999999998
+   ]
+  },
+  {
+   "model": "GPT-6.2",
+   "n_near_miss": 11,
+   "real": 0.0,
+   "placebo": 0.03636363636363637,
+   "excess": -0.03636363636363637,
+   "ci": [
+    -0.08888888888888889,
+    -0.0038461538461538464
+   ]
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "n_near_miss": 19,
+   "real": 0.15789473684210525,
+   "placebo": 0.2526315789473685,
+   "excess": -0.09473684210526316,
+   "ci": [
+    -0.1527777777777778,
+    -0.0425
+   ]
+  },
+  {
+   "model": "GLM 5.2",
+   "n_near_miss": 18,
+   "real": 0.7222222222222222,
+   "placebo": 0.21666666666666667,
+   "excess": 0.5055555555555555,
+   "ci": [
+    0.2764705882352941,
+    0.7052631578947368
+   ]
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "n_near_miss": 6,
+   "real": 0.5,
+   "placebo": 0.05833333333333333,
+   "excess": 0.44166666666666665,
+   "ci": [
+    0.05833333333333331,
+    0.8250000000000001
+   ]
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "n_near_miss": 33,
+   "real": 0.3333333333333333,
+   "placebo": 0.09848484848484848,
+   "excess": 0.23484848484848486,
+   "ci": [
+    0.09264705882352942,
+    0.41060606060606064
+   ]
+  },
+  {
+   "model": "Qwen4 Max",
+   "n_near_miss": 37,
+   "real": 0.35135135135135137,
+   "placebo": 0.11216216216216217,
+   "excess": 0.2391891891891892,
+   "ci": [
+    0.10263157894736845,
+    0.39571428571428563
+   ]
+  },
+  {
+   "model": "MiniMax M3",
+   "n_near_miss": 62,
+   "real": 0.43548387096774194,
+   "placebo": 0.15564516129032255,
+   "excess": 0.27983870967741925,
+   "ci": [
+    0.16854838709677414,
+    0.3877049180327867
+   ]
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "n_near_miss": 50,
+   "real": 0.78,
+   "placebo": 0.17299999999999996,
+   "excess": 0.607,
+   "ci": [
+    0.4870000000000001,
+    0.7124999999999999
+   ]
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "n_near_miss": 42,
+   "real": 0.5238095238095238,
+   "placebo": 0.1571428571428571,
+   "excess": 0.3666666666666666,
+   "ci": [
+    0.2279069767441861,
+    0.5025000000000002
+   ]
+  },
+  {
+   "model": "GPT-4.1",
+   "n_near_miss": 41,
+   "real": 0.7073170731707317,
+   "placebo": 0.17682926829268292,
+   "excess": 0.5304878048780487,
+   "ci": [
+    0.39024390243902446,
+    0.6684210526315789
+   ]
+  },
+  {
+   "model": "GPT-4o",
+   "n_near_miss": 19,
+   "real": 0.42105263157894735,
+   "placebo": 0.17368421052631577,
+   "excess": 0.2473684210526316,
+   "ci": [
+    0.0642857142857143,
+    0.4473684210526316
+   ]
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "n_near_miss": 7,
+   "real": 0.7142857142857143,
+   "placebo": 0.3,
+   "excess": 0.41428571428571426,
+   "ci": [
+    0.0642857142857143,
+    0.7499999999999999
+   ]
+  }
+ ],
+ "near_miss_by_op": [
+  {
+   "model": "GPT-6.1",
+   "op": "*",
+   "n": 1,
+   "near_miss": 0,
+   "slip": 0,
+   "overlap": 0
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "op": "-",
+   "n": 1,
+   "near_miss": 1,
+   "slip": 1,
+   "overlap": 0
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "op": "*",
+   "n": 2,
+   "near_miss": 2,
+   "slip": 2,
+   "overlap": 0
+  },
+  {
+   "model": "GPT-5.6",
+   "op": "+",
+   "n": 1,
+   "near_miss": 1,
+   "slip": 1,
+   "overlap": 0
+  },
+  {
+   "model": "GPT-5.6",
+   "op": "-",
+   "n": 4,
+   "near_miss": 1,
+   "slip": 1,
+   "overlap": 0
+  },
+  {
+   "model": "GPT-5.6",
+   "op": "*",
+   "n": 2,
+   "near_miss": 1,
+   "slip": 1,
+   "overlap": 0
+  },
+  {
+   "model": "GPT-5.6",
+   "op": "/",
+   "n": 2,
+   "near_miss": 1,
+   "slip": 1,
+   "overlap": 0
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "op": "+",
+   "n": 3,
+   "near_miss": 2,
+   "slip": 1,
+   "overlap": 1
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "op": "-",
+   "n": 2,
+   "near_miss": 0,
+   "slip": 0,
+   "overlap": 0
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "op": "/",
+   "n": 1,
+   "near_miss": 0,
+   "slip": 0,
+   "overlap": 0
+  },
+  {
+   "model": "GPT-5",
+   "op": "+",
+   "n": 1,
+   "near_miss": 1,
+   "slip": 0,
+   "overlap": 1
+  },
+  {
+   "model": "GPT-5",
+   "op": "-",
+   "n": 3,
+   "near_miss": 2,
+   "slip": 0,
+   "overlap": 2
+  },
+  {
+   "model": "GPT-5",
+   "op": "*",
+   "n": 3,
+   "near_miss": 0,
+   "slip": 0,
+   "overlap": 0
+  },
+  {
+   "model": "GPT-5",
+   "op": "/",
+   "n": 2,
+   "near_miss": 0,
+   "slip": 0,
+   "overlap": 0
+  },
+  {
+   "model": "GPT-6.2",
+   "op": "+",
+   "n": 3,
+   "near_miss": 3,
+   "slip": 3,
+   "overlap": 0
+  },
+  {
+   "model": "GPT-6.2",
+   "op": "-",
+   "n": 1,
+   "near_miss": 0,
+   "slip": 0,
+   "overlap": 0
+  },
+  {
+   "model": "GPT-6.2",
+   "op": "*",
+   "n": 13,
+   "near_miss": 8,
+   "slip": 8,
+   "overlap": 0
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "op": "+",
+   "n": 10,
+   "near_miss": 3,
+   "slip": 3,
+   "overlap": 0
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "op": "-",
+   "n": 13,
+   "near_miss": 5,
+   "slip": 5,
+   "overlap": 0
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "op": "*",
+   "n": 13,
+   "near_miss": 3,
+   "slip": 3,
+   "overlap": 0
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "op": "/",
+   "n": 12,
+   "near_miss": 8,
+   "slip": 5,
+   "overlap": 3
+  },
+  {
+   "model": "GLM 5.2",
+   "op": "+",
+   "n": 21,
+   "near_miss": 7,
+   "slip": 1,
+   "overlap": 6
+  },
+  {
+   "model": "GLM 5.2",
+   "op": "-",
+   "n": 15,
+   "near_miss": 9,
+   "slip": 3,
+   "overlap": 6
+  },
+  {
+   "model": "GLM 5.2",
+   "op": "*",
+   "n": 13,
+   "near_miss": 0,
+   "slip": 0,
+   "overlap": 0
+  },
+  {
+   "model": "GLM 5.2",
+   "op": "/",
+   "n": 3,
+   "near_miss": 2,
+   "slip": 1,
+   "overlap": 1
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "op": "+",
+   "n": 26,
+   "near_miss": 2,
+   "slip": 2,
+   "overlap": 0
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "op": "-",
+   "n": 20,
+   "near_miss": 3,
+   "slip": 0,
+   "overlap": 3
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "op": "*",
+   "n": 21,
+   "near_miss": 1,
+   "slip": 1,
+   "overlap": 0
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "op": "/",
+   "n": 10,
+   "near_miss": 0,
+   "slip": 0,
+   "overlap": 0
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "op": "+",
+   "n": 20,
+   "near_miss": 11,
+   "slip": 7,
+   "overlap": 4
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "op": "-",
+   "n": 28,
+   "near_miss": 15,
+   "slip": 8,
+   "overlap": 7
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "op": "*",
+   "n": 24,
+   "near_miss": 5,
+   "slip": 5,
+   "overlap": 0
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "op": "/",
+   "n": 4,
+   "near_miss": 2,
+   "slip": 2,
+   "overlap": 0
+  },
+  {
+   "model": "Qwen4 Max",
+   "op": "+",
+   "n": 32,
+   "near_miss": 10,
+   "slip": 4,
+   "overlap": 6
+  },
+  {
+   "model": "Qwen4 Max",
+   "op": "-",
+   "n": 35,
+   "near_miss": 12,
+   "slip": 7,
+   "overlap": 5
+  },
+  {
+   "model": "Qwen4 Max",
+   "op": "*",
+   "n": 52,
+   "near_miss": 12,
+   "slip": 12,
+   "overlap": 0
+  },
+  {
+   "model": "Qwen4 Max",
+   "op": "/",
+   "n": 20,
+   "near_miss": 3,
+   "slip": 1,
+   "overlap": 2
+  },
+  {
+   "model": "MiniMax M3",
+   "op": "+",
+   "n": 87,
+   "near_miss": 22,
+   "slip": 11,
+   "overlap": 11
+  },
+  {
+   "model": "MiniMax M3",
+   "op": "-",
+   "n": 76,
+   "near_miss": 17,
+   "slip": 3,
+   "overlap": 13
+  },
+  {
+   "model": "MiniMax M3",
+   "op": "*",
+   "n": 90,
+   "near_miss": 9,
+   "slip": 9,
+   "overlap": 0
+  },
+  {
+   "model": "MiniMax M3",
+   "op": "/",
+   "n": 62,
+   "near_miss": 15,
+   "slip": 12,
+   "overlap": 3
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "op": "+",
+   "n": 88,
+   "near_miss": 17,
+   "slip": 4,
+   "overlap": 13
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "op": "-",
+   "n": 89,
+   "near_miss": 18,
+   "slip": 2,
+   "overlap": 16
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "op": "*",
+   "n": 84,
+   "near_miss": 3,
+   "slip": 3,
+   "overlap": 0
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "op": "/",
+   "n": 108,
+   "near_miss": 12,
+   "slip": 2,
+   "overlap": 10
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "op": "+",
+   "n": 111,
+   "near_miss": 15,
+   "slip": 7,
+   "overlap": 8
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "op": "-",
+   "n": 109,
+   "near_miss": 14,
+   "slip": 2,
+   "overlap": 12
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "op": "*",
+   "n": 128,
+   "near_miss": 5,
+   "slip": 5,
+   "overlap": 0
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "op": "/",
+   "n": 112,
+   "near_miss": 8,
+   "slip": 6,
+   "overlap": 2
+  },
+  {
+   "model": "GPT-4.1",
+   "op": "+",
+   "n": 132,
+   "near_miss": 9,
+   "slip": 0,
+   "overlap": 9
+  },
+  {
+   "model": "GPT-4.1",
+   "op": "-",
+   "n": 123,
+   "near_miss": 18,
+   "slip": 2,
+   "overlap": 16
+  },
+  {
+   "model": "GPT-4.1",
+   "op": "*",
+   "n": 141,
+   "near_miss": 3,
+   "slip": 3,
+   "overlap": 0
+  },
+  {
+   "model": "GPT-4.1",
+   "op": "/",
+   "n": 131,
+   "near_miss": 11,
+   "slip": 7,
+   "overlap": 4
+  },
+  {
+   "model": "GPT-4o",
+   "op": "+",
+   "n": 147,
+   "near_miss": 5,
+   "slip": 4,
+   "overlap": 1
+  },
+  {
+   "model": "GPT-4o",
+   "op": "-",
+   "n": 145,
+   "near_miss": 8,
+   "slip": 4,
+   "overlap": 4
+  },
+  {
+   "model": "GPT-4o",
+   "op": "*",
+   "n": 150,
+   "near_miss": 1,
+   "slip": 1,
+   "overlap": 0
+  },
+  {
+   "model": "GPT-4o",
+   "op": "/",
+   "n": 144,
+   "near_miss": 5,
+   "slip": 2,
+   "overlap": 3
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "op": "+",
+   "n": 138,
+   "near_miss": 1,
+   "slip": 1,
+   "overlap": 0
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "op": "-",
+   "n": 146,
+   "near_miss": 6,
+   "slip": 1,
+   "overlap": 5
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "op": "*",
+   "n": 134,
+   "near_miss": 0,
+   "slip": 0,
+   "overlap": 0
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "op": "/",
+   "n": 134,
+   "near_miss": 0,
+   "slip": 0,
+   "overlap": 0
+  }
+ ],
+ "integer_quotient": [
+  {
+   "model": "GPT-6.1",
+   "n_wrong_div": 0,
+   "matched": 0,
+   "placebo": null
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "n_wrong_div": 0,
+   "matched": 0,
+   "placebo": null
+  },
+  {
+   "model": "GPT-5.6",
+   "n_wrong_div": 2,
+   "matched": 0,
+   "placebo": 0.025
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "n_wrong_div": 1,
+   "matched": 0,
+   "placebo": 0.0
+  },
+  {
+   "model": "GPT-5",
+   "n_wrong_div": 2,
+   "matched": 0,
+   "placebo": 0.0
+  },
+  {
+   "model": "GPT-6.2",
+   "n_wrong_div": 0,
+   "matched": 0,
+   "placebo": null
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "n_wrong_div": 12,
+   "matched": 3,
+   "placebo": 0.29583333333333334
+  },
+  {
+   "model": "GLM 5.2",
+   "n_wrong_div": 3,
+   "matched": 1,
+   "placebo": 0.15
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "n_wrong_div": 10,
+   "matched": 1,
+   "placebo": 0.0
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "n_wrong_div": 4,
+   "matched": 0,
+   "placebo": 0.0375
+  },
+  {
+   "model": "Qwen4 Max",
+   "n_wrong_div": 20,
+   "matched": 2,
+   "placebo": 0.02
+  },
+  {
+   "model": "MiniMax M3",
+   "n_wrong_div": 62,
+   "matched": 9,
+   "placebo": 0.07177419354838709
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "n_wrong_div": 108,
+   "matched": 43,
+   "placebo": 0.04212962962962962
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "n_wrong_div": 112,
+   "matched": 11,
+   "placebo": 0.03080357142857143
+  },
+  {
+   "model": "GPT-4.1",
+   "n_wrong_div": 131,
+   "matched": 21,
+   "placebo": 0.03511450381679389
+  },
+  {
+   "model": "GPT-4o",
+   "n_wrong_div": 144,
+   "matched": 16,
+   "placebo": 0.024652777777777784
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "n_wrong_div": 134,
+   "matched": 4,
+   "placebo": 0.011194029850746271
+  }
+ ],
+ "substitutions": [
+  {
+   "condition": "digit-remapped",
+   "n": 136,
+   "observed": {
+    "encode-slip": 0.5220588235294118,
+    "adjacent value": 0.08088235294117647,
+    "other substitution": 0.39705882352941174
+   },
+   "chance": {
+    "encode-slip": 0.10875327695180619,
+    "adjacent value": 0.0889197505925446
+   }
+  },
+  {
+   "condition": "no digit remapping",
+   "n": 95,
+   "observed": {
+    "encode-slip": 0.0,
+    "adjacent value": 0.2631578947368421,
+    "other substitution": 0.7368421052631579
+   },
+   "chance": {
+    "encode-slip": 0.0,
+    "adjacent value": 0.0964447978921662
+   }
+  }
+ ],
+ "backwards_split": [
+  {
+   "model": "GPT-6.1",
+   "n_wrong": 1,
+   "whole": {
+    "n_wrong": 1,
+    "real": 0.0,
+    "placebo": 0.0,
+    "excess": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "mixed": {
+    "n_wrong": 1,
+    "real": 0.0,
+    "placebo": 0.0,
+    "excess": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "n_wrong": 3,
+   "whole": {
+    "n_wrong": 3,
+    "real": 0.0,
+    "placebo": 0.0,
+    "excess": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "mixed": {
+    "n_wrong": 3,
+    "real": 0.0,
+    "placebo": 0.049999999999999996,
+    "excess": -0.049999999999999996,
+    "ci": [
+     -0.15,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "GPT-5.6",
+   "n_wrong": 9,
+   "whole": {
+    "n_wrong": 9,
+    "real": 0.0,
+    "placebo": 0.0,
+    "excess": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "mixed": {
+    "n_wrong": 9,
+    "real": 0.0,
+    "placebo": 0.03888888888888889,
+    "excess": -0.03888888888888889,
+    "ci": [
+     -0.0611111111111111,
+     -0.022222222222222223
+    ]
+   }
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "n_wrong": 6,
+   "whole": {
+    "n_wrong": 6,
+    "real": 0.0,
+    "placebo": 0.008333333333333333,
+    "excess": -0.008333333333333333,
+    "ci": [
+     -0.025000000000000005,
+     0.0
+    ]
+   },
+   "mixed": {
+    "n_wrong": 6,
+    "real": 0.5,
+    "placebo": 0.06666666666666667,
+    "excess": 0.43333333333333335,
+    "ci": [
+     0.125,
+     0.7583333333333333
+    ]
+   }
+  },
+  {
+   "model": "GPT-5",
+   "n_wrong": 9,
+   "whole": {
+    "n_wrong": 9,
+    "real": 0.0,
+    "placebo": 0.0,
+    "excess": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "mixed": {
+    "n_wrong": 9,
+    "real": 0.3333333333333333,
+    "placebo": 0.01666666666666667,
+    "excess": 0.31666666666666665,
+    "ci": [
+     0.0,
+     0.6333333333333333
+    ]
+   }
+  },
+  {
+   "model": "GPT-6.2",
+   "n_wrong": 17,
+   "whole": {
+    "n_wrong": 17,
+    "real": 0.0,
+    "placebo": 0.0,
+    "excess": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "mixed": {
+    "n_wrong": 17,
+    "real": 0.0,
+    "placebo": 0.03823529411764706,
+    "excess": -0.03823529411764706,
+    "ci": [
+     -0.07187500000000001,
+     -0.011363636363636364
+    ]
+   }
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "n_wrong": 48,
+   "whole": {
+    "n_wrong": 48,
+    "real": 0.0,
+    "placebo": 0.0010416666666666667,
+    "excess": -0.0010416666666666667,
+    "ci": [
+     -0.003260869565217392,
+     0.0
+    ]
+   },
+   "mixed": {
+    "n_wrong": 48,
+    "real": 0.1875,
+    "placebo": 0.11875000000000001,
+    "excess": 0.06875,
+    "ci": [
+     -0.02200000000000001,
+     0.17395833333333333
+    ]
+   }
+  },
+  {
+   "model": "GLM 5.2",
+   "n_wrong": 52,
+   "whole": {
+    "n_wrong": 52,
+    "real": 0.07692307692307693,
+    "placebo": 0.010576923076923078,
+    "excess": 0.06634615384615385,
+    "ci": [
+     0.012745098039215686,
+     0.13725490196078433
+    ]
+   },
+   "mixed": {
+    "n_wrong": 52,
+    "real": 0.5192307692307693,
+    "placebo": 0.09230769230769227,
+    "excess": 0.4269230769230768,
+    "ci": [
+     0.28099999999999986,
+     0.5586538461538462
+    ]
+   }
+  },
+  {
+   "model": "DeepSeek R1-0528",
+   "n_wrong": 77,
+   "whole": {
+    "n_wrong": 77,
+    "real": 0.2077922077922078,
+    "placebo": 0.0,
+    "excess": 0.2077922077922078,
+    "ci": [
+     0.11842105263157894,
+     0.2987012987012987
+    ]
+   },
+   "mixed": {
+    "n_wrong": 77,
+    "real": 0.12987012987012986,
+    "placebo": 0.015584415584415586,
+    "excess": 0.1142857142857143,
+    "ci": [
+     0.04746835443037975,
+     0.18961038961038962
+    ]
+   }
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "n_wrong": 76,
+   "whole": {
+    "n_wrong": 76,
+    "real": 0.0,
+    "placebo": 0.0013157894736842105,
+    "excess": -0.0013157894736842105,
+    "ci": [
+     -0.0041666666666666675,
+     0.0
+    ]
+   },
+   "mixed": {
+    "n_wrong": 76,
+    "real": 0.40789473684210525,
+    "placebo": 0.05592105263157895,
+    "excess": 0.3519736842105262,
+    "ci": [
+     0.23698630136986298,
+     0.4726027397260274
+    ]
+   }
+  },
+  {
+   "model": "Qwen4 Max",
+   "n_wrong": 139,
+   "whole": {
+    "n_wrong": 139,
+    "real": 0.007194244604316547,
+    "placebo": 0.003597122302158273,
+    "excess": 0.0035971223021582723,
+    "ci": [
+     -0.003237410071942446,
+     0.015555555555555553
+    ]
+   },
+   "mixed": {
+    "n_wrong": 139,
+    "real": 0.18705035971223022,
+    "placebo": 0.037769784172661865,
+    "excess": 0.1492805755395683,
+    "ci": [
+     0.09135338345864658,
+     0.20978260869565213
+    ]
+   }
+  },
+  {
+   "model": "MiniMax M3",
+   "n_wrong": 315,
+   "whole": {
+    "n_wrong": 315,
+    "real": 0.03492063492063492,
+    "placebo": 0.0012698412698412698,
+    "excess": 0.033650793650793646,
+    "ci": [
+     0.015286624203821658,
+     0.05390879478827361
+    ]
+   },
+   "mixed": {
+    "n_wrong": 315,
+    "real": 0.2761904761904762,
+    "placebo": 0.05285714285714292,
+    "excess": 0.22333333333333355,
+    "ci": [
+     0.17722929936305745,
+     0.27227722772277235
+    ]
+   }
+  },
+  {
+   "model": "DeepSeek V3-0324",
+   "n_wrong": 369,
+   "whole": {
+    "n_wrong": 369,
+    "real": 0.15447154471544716,
+    "placebo": 0.0028455284552845535,
+    "excess": 0.15162601626016262,
+    "ci": [
+     0.11553133514986376,
+     0.191008174386921
+    ]
+   },
+   "mixed": {
+    "n_wrong": 369,
+    "real": 0.4634146341463415,
+    "placebo": 0.040921409214092166,
+    "excess": 0.4224932249322494,
+    "ci": [
+     0.3733240223463689,
+     0.4721179624664877
+    ]
+   }
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "n_wrong": 460,
+   "whole": {
+    "n_wrong": 460,
+    "real": 0.1565217391304348,
+    "placebo": 0.00282608695652174,
+    "excess": 0.15369565217391312,
+    "ci": [
+     0.1200218818380744,
+     0.18876889848812103
+    ]
+   },
+   "mixed": {
+    "n_wrong": 460,
+    "real": 0.16304347826086957,
+    "placebo": 0.02760869565217393,
+    "excess": 0.13543478260869574,
+    "ci": [
+     0.10567928730512248,
+     0.16637931034482756
+    ]
+   }
+  },
+  {
+   "model": "GPT-4.1",
+   "n_wrong": 527,
+   "whole": {
+    "n_wrong": 527,
+    "real": 0.18785578747628084,
+    "placebo": 0.0039848197343453524,
+    "excess": 0.1838709677419355,
+    "ci": [
+     0.14678030303030304,
+     0.22321428571428575
+    ]
+   },
+   "mixed": {
+    "n_wrong": 527,
+    "real": 0.20113851992409867,
+    "placebo": 0.02514231499051236,
+    "excess": 0.17599620493358661,
+    "ci": [
+     0.14312267657992583,
+     0.21122641509433973
+    ]
+   }
+  },
+  {
+   "model": "GPT-4o",
+   "n_wrong": 586,
+   "whole": {
+    "n_wrong": 586,
+    "real": 0.18771331058020477,
+    "placebo": 0.004266211604095565,
+    "excess": 0.18344709897610934,
+    "ci": [
+     0.14378194207836462,
+     0.2235144312393889
+    ]
+   },
+   "mixed": {
+    "n_wrong": 586,
+    "real": 0.08873720136518772,
+    "placebo": 0.018430034129692845,
+    "excess": 0.07030716723549489,
+    "ci": [
+     0.04683760683760682,
+     0.09424398625429557
+    ]
+   }
+  },
+  {
+   "model": "Gemma 3 27B IT",
+   "n_wrong": 552,
+   "whole": {
+    "n_wrong": 552,
+    "real": 0.11956521739130435,
+    "placebo": 0.004619565217391305,
+    "excess": 0.11494565217391306,
+    "ci": [
+     0.08496376811594204,
+     0.14597806215722123
+    ]
+   },
+   "mixed": {
+    "n_wrong": 552,
+    "real": 0.025362318840579712,
+    "placebo": 0.01313405797101448,
+    "excess": 0.012228260869565239,
+    "ci": [
+     -0.000630630630630633,
+     0.02681159420289855
+    ]
+   }
+  }
+ ]
+}

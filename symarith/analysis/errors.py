@@ -148,7 +148,7 @@ def model_free_items() -> list[dict]:
 def model_items(model: str) -> list[dict]:
     """The model's responses. Cut off = ended at the token limit or by a content filter; where a
     recorded cut-off matches several responses, the first of them in order counts."""
-    unmatched = json.loads((RUNS / "main" / "unmatched-finish-reasons.json").read_text()).get(model, [])
+    unmatched = json.loads((RUNS / "main" / "ambiguous-cut-offs.json").read_text()).get(model, [])
     left = {i: group["records"] for i, group in enumerate(unmatched)}
     out = []
     for r in ordered(responses("main", model)):

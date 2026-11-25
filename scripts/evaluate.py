@@ -75,7 +75,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("experiment", choices=sorted(CONFIG["experiments"]))
     parser.add_argument("--models", help="comma-separated subset of the experiment's models")
-    parser.add_argument("--limit", type=int, help="only the first N problems (a smoke test)")
+    parser.add_argument("--limit", type=int, help="only the first N rows of the problem set (a smoke test)")
     args = parser.parse_args()
     entries = [e if isinstance(e, dict) else {"model": e} for e in CONFIG["experiments"][args.experiment]]
     chosen = set(args.models.split(",")) if args.models else None

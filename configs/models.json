@@ -338,5 +338,78 @@
         }
       }
     }
+  },
+  "stress": {
+    "max_tokens": 16384,
+    "models": {
+      "gpt-4o": {
+        "model": "openai/gpt-4o",
+        "request": {
+          "provider": {
+            "order": [
+              "openai"
+            ],
+            "allow_fallbacks": false
+          }
+        }
+      },
+      "gpt-4.1": {
+        "model": "openai/gpt-4.1",
+        "request": {
+          "provider": {
+            "order": [
+              "openai"
+            ],
+            "allow_fallbacks": false
+          }
+        }
+      },
+      "gpt-5.6-sol": {
+        "model": "openai/gpt-5.6-sol",
+        "request": {
+          "provider": {
+            "order": [
+              "openai"
+            ],
+            "allow_fallbacks": false
+          },
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "gpt-6.1-sol-openrouter": {
+        "model": "openai/gpt-6.1-sol",
+        "request": {
+          "provider": {
+            "order": [
+              "openai"
+            ],
+            "allow_fallbacks": false
+          },
+          "reasoning": {
+            "effort": "medium"
+          }
+        },
+        "lengths": [
+          120,
+          240
+        ]
+      },
+      "gpt-6.2-sol": {
+        "model": "openai/gpt-6.2-sol",
+        "request": {
+          "provider": {
+            "order": [
+              "openai"
+            ],
+            "allow_fallbacks": false
+          },
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      }
+    }
   }
 }
