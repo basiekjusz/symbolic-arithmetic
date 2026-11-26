@@ -46,7 +46,7 @@ cp .env.example .env              # OPENROUTER_API_KEY
 set -a; source .env; set +a
 uv run python -m symarith.data
 uv run python scripts/evaluate.py main --models gpt-4o --limit 8     # writes runs/main/gpt-4o.jsonl
-uv run python scripts/stress_test.py gpt-4o --lengths 4 --limit 2    # writes runs/stress/gpt-4o.jsonl
+uv run python scripts/stress_test.py gpt-4o --lengths 4 --limit 1 --out smoke.jsonl
 ```
 
 Experiments of `scripts/evaluate.py`: `main`, `io`, `io_flipped`, `screening`, `probing`. Responses are

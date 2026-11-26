@@ -13,7 +13,7 @@ from huggingface_hub import snapshot_download
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "basiekjusz/symbolic-arithmetic-runs"
-REVISION = "67b4c2e026176bd95a6f30b77ca6e3ff7a626c2f"
+REVISION = "d6165f51680e9388d254198fd69a87d07a767e3e"
 
 
 def main() -> None:

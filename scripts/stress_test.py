@@ -52,12 +52,13 @@ def main() -> None:
     parser.add_argument("--key-env", default=CONFIG["api"]["token_env"])
     parser.add_argument("--model-id", help="model name sent to the API (default: from the config)")
     parser.add_argument("--concurrency", type=int, default=8)
+    parser.add_argument("--out", type=Path, help="output file (default: runs/stress/<model>.jsonl)")
     args = parser.parse_args()
     entry = CONFIG["stress"]["models"].get(args.model, {"request": {}})
     lengths = args.lengths or entry.get("lengths") or [4, 20, 60, 120, 240]
     problems = [json.loads(line) for line in (ROOT / "data" / "stress.jsonl").open()]
     problems = [p for p in problems if p["digits"] in lengths and (args.limit is None or p["index"] < args.limit)]
-    out = ROOT / "runs" / "stress" / f"{args.model}.jsonl"
+    out = args.out or ROOT / "runs" / "stress" / f"{args.model}.jsonl"
     out.parent.mkdir(parents=True, exist_ok=True)
     done = {json.loads(line)["id"] for line in out.open()} if out.exists() else set()
     todo = [p for p in problems if p["id"] not in done]

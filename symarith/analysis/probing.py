@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import time
 import warnings
 from collections import defaultdict
@@ -472,18 +473,36 @@ def decoding_steps() -> dict:
 
 # --- screening -------------------------------------------------------------------------------
 
+SCREENED = {"qwen3.5-9b-bf16": "Qwen3.5-9B", "qwen3.5-27b-bf16": "Qwen3.5-27B"}
+BARE_BOX = re.compile(r"\s*\$*\\boxed\{[^{}]*\}\$*\s*")
+
+
+def digit_accuracy(predicted: str, target: str) -> float:
+    """Share of answer digits right, right-aligned."""
+    padded = predicted[-len(target):].rjust(len(target))
+    return sum(p == t for p, t in zip(padded, target)) / len(target)
+
+
 def screening() -> dict:
-    """Working vs. answer-only prompts, with regular and remapped digits."""
-    rows = responses("screening", "qwen3.5-9b-bf16")
-    cells = {f"{c}/{s}": accuracy([r for r in rows if (r["condition"], r["style"]) == (c, s)])
-             for c in ("regular", "digit") for s in ("working", "answer_only")}
-    outcome = {(r["condition"], r["style"], r["problem_id"]): r["correct"] for r in rows}
-    problems = sorted({r["problem_id"] for r in rows})
-    tests = {f"{a[0]}/{a[1]} vs {b[0]}/{b[1]}": paired([(outcome[(*a, p)], outcome[(*b, p)]) for p in problems])
-             for a, b in ((("digit", "working"), ("digit", "answer_only")),
-                          (("regular", "working"), ("regular", "answer_only")),
-                          (("regular", "answer_only"), ("digit", "answer_only")))}
-    return {"cells": cells, "tests": tests}
+    """Working vs. answer-only prompts, with regular and remapped digits, both thinking off."""
+    out = {}
+    for model in SCREENED:
+        rows = responses("screening", model)
+        cells = {}
+        for c in ("regular", "digit"):
+            for s in ("working", "answer_only"):
+                cell = [r for r in rows if (r["condition"], r["style"]) == (c, s)]
+                cells[f"{c}/{s}"] = {**accuracy(cell),
+                                     "digit_accuracy": float(np.mean([digit_accuracy(r["extracted"], r["answer"]) for r in cell])),
+                                     "bare_box": float(np.mean([bool(BARE_BOX.fullmatch(r["response"])) for r in cell]))}
+        outcome = {(r["condition"], r["style"], r["problem_id"]): r["correct"] for r in rows}
+        problems = sorted({r["problem_id"] for r in rows})
+        tests = {f"{a[0]}/{a[1]} vs {b[0]}/{b[1]}": paired([(outcome[(*a, p)], outcome[(*b, p)]) for p in problems])
+                 for a, b in ((("digit", "working"), ("digit", "answer_only")),
+                              (("regular", "working"), ("regular", "answer_only")),
+                              (("regular", "answer_only"), ("digit", "answer_only")))}
+        out[model] = {"cells": cells, "tests": tests}
+    return out
 
 
 # --- report and figures ----------------------------------------------------------------------
@@ -572,15 +591,19 @@ def report(R: dict) -> str:
     for i in range(len(tw["acc"])):
         L.append(f"| {i}{'*' if i in FULL_ATTENTION else ''} | {S['value']['acc'][i]:.3f} | {tw['acc'][i]:.3f} | "
                  f"{tw['acc_vs_written'][i]:.3f} |")
-    sc = R["screening"]
-    L += ["", "## Screening: working vs. answer-only", "", "Qwen3.5-9B (thinking off), 210 base-10 additions.", "",
-          "| Digits | Prompt | Accuracy [Wilson 95% CI] |", "|---|---|---|"]
-    for key, c in sc["cells"].items():
-        L.append(f"| {key.replace('/', ' | ')} | {c['correct']}/{c['n']} ({100 * c['accuracy']:.1f}%) "
-                 f"[{100 * max(c['wilson_95'][0], 0):.1f}, {100 * c['wilson_95'][1]:.1f}] |")
-    L += ["", "| Comparison | Only first correct | Only second correct | Exact McNemar p |", "|---|---:|---:|---:|"]
-    for name, t in sc["tests"].items():
-        L.append(f"| {name} | {t['a_only']} | {t['b_only']} | {fmt_p(t['p'])} |")
+    L += ["", "## Screening: working vs. answer-only", "",
+          "210 base-10 additions, thinking off. Digits: share of answer digits right; bare: share of responses that "
+          "are only a boxed answer.", "",
+          "| Model | Digits | Prompt | Accuracy [Wilson 95% CI] | Answer digits right | Bare |", "|---|---|---|---|---:|---:|"]
+    for model, sc in R["screening"].items():
+        for key, c in sc["cells"].items():
+            L.append(f"| {SCREENED[model]} | {key.replace('/', ' | ')} | {c['correct']}/{c['n']} ({100 * c['accuracy']:.1f}%) "
+                     f"[{100 * max(c['wilson_95'][0], 0):.1f}, {100 * c['wilson_95'][1]:.1f}] | "
+                     f"{100 * c['digit_accuracy']:.1f}% | {100 * c['bare_box']:.1f}% |")
+    L += ["", "| Model | Comparison | Only first correct | Only second correct | Exact McNemar p |", "|---|---|---:|---:|---:|"]
+    for model, sc in R["screening"].items():
+        for name, t in sc["tests"].items():
+            L.append(f"| {SCREENED[model]} | {name} | {t['a_only']} | {t['b_only']} | {fmt_p(t['p'])} |")
     return "\n".join(L) + "\n"
 
 
