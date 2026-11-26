@@ -244,7 +244,9 @@ class Digits:
     """The remapped operand digits (position A) with their targets and later decoding."""
 
     def __init__(self):
-        self.acts, meta = remapped("A")
+        self.acts, meta = load_kind("A")  # memory-mapped: only the rows of one layer are read at a time
+        self.rows = np.flatnonzero([m["condition"] == "digit" for m in meta])
+        meta = [meta[i] for i in self.rows]
         mappings = {row["problem_id"]: {int(k): int(v) for k, v in row["digit_mapping"].items()}
                     for row in items("probing").values() if row["condition"] == "digit"}
         decoded = [m for m in load_kind("C")[1] if m["condition"] == "digit"]
@@ -279,7 +281,7 @@ class Digits:
         return "copied" if w == self.symbols[i] else "other"
 
     def X(self, layer: int) -> np.ndarray:
-        return np.asarray(self.acts[:, layer], dtype=np.float32)
+        return np.asarray(self.acts[self.rows, layer], dtype=np.float32)
 
     def summary(self) -> dict:
         return {
@@ -424,13 +426,15 @@ def analyse(d: Digits) -> dict:
         "value": learning_curve(X, d.values, d.groups, C_value),
         "backwards": learning_curve(Xb, d.backwards, d.groups, float(np.median(Cs_b)), train_mask=u, score_mask=u),
     }
+    acts = d.acts[d.rows]
     out["curves"] = {
-        "value": cv_curve(d.acts, d.values, d.groups, C_value)[0]["acc"],
-        "backwards": cv_curve(d.acts, d.backwards, d.groups, float(np.median(Cs_b)), train_mask=u, test_mask=u)[0]["acc"],
-        "symbol": cv_curve(d.acts, d.symbols, d.groups, C_value)[0]["acc"],
-        "shuffled": cv_curve(d.acts, shuffled, d.groups, C_value)[0]["acc"],
-        "n_layers": d.acts.shape[1],
+        "value": cv_curve(acts, d.values, d.groups, C_value)[0]["acc"],
+        "backwards": cv_curve(acts, d.backwards, d.groups, float(np.median(Cs_b)), train_mask=u, test_mask=u)[0]["acc"],
+        "symbol": cv_curve(acts, d.symbols, d.groups, C_value)[0]["acc"],
+        "shuffled": cv_curve(acts, shuffled, d.groups, C_value)[0]["acc"],
+        "n_layers": acts.shape[1],
     }
+    del acts
     print(f"curves ({time.time() - t0:.0f}s)", flush=True)
     return out
 
