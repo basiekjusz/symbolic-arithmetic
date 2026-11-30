@@ -13,25 +13,8 @@
    "copied": 104,
    "other": 142,
    "missing": 460
-  },
-  "categories_unambiguous": {
-   "correct": 3232,
-   "backwards": 2074,
-   "copied": 104,
-   "other": 142,
-   "missing": 460
   }
  },
- "full_attention_layers": [
-  4,
-  8,
-  12,
-  16,
-  20,
-  24,
-  28,
-  32
- ],
  "H1": {
   "C_per_fold": [
    0.1,
@@ -712,57 +695,6 @@
    0.09181636726546906
   ],
   "n_layers": 33
- },
- "seconds": 7246.226374864578,
- "extract": {
-  "model": "Qwen/Qwen3.5-9B",
-  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
-  "model_commit": null,
-  "backend": "torch",
-  "dtype": "bfloat16",
-  "samples": [
-   "samples/samples_rq3_full_modified_digits_working_2026-10-17T19-26-47.687953.jsonl",
-   "samples/samples_rq3_full_standard_working_2026-10-17T19-26-47.687953.jsonl"
-  ],
-  "torch": "2.9.1+cu128",
-  "gpu": "NVIDIA A40",
-  "n_layers": 32,
-  "fast_linear_attention": {
-   "fla": true,
-   "causal_conv1d": true
-  },
-  "n_items": 2004,
-  "wall_seconds": 424.97274017333984,
-  "forward_seconds": 372.3218443393707,
-  "forward_tokens": 907160,
-  "peak_memory_gb": 19.668135424,
-  "max_abs_activation": 280.0,
-  "n_positions": {
-   "A": 12024,
-   "B": 2004,
-   "C": 11564,
-   "D": 3561
-  },
-  "token_agreement": 0.9966737501046814,
-  "digit_agreement": {
-   "C": 0.9999135247319266,
-   "D": 0.984554900308902
-  }
- },
- "args": {
-  "acts_dir": ".cache/rq3-probe/hf/runs/rq3-probes/full-2026-10-17-bf16",
-  "data": "experiments/rq3-probes/data/full/modified_digits.jsonl",
-  "layer": "16",
-  "backwards_layer": "26",
-  "out": "experiments/rq3-probes/results/full",
-  "output_stem": "qwen3.5-9b-bf16",
-  "title": "RQ3 probes \u2014 Qwen3.5-9B bf16, full run (1,002 problems, confirmatory)",
-  "no_curves": "False",
-  "extra": "",
-  "plot_only": "False"
- },
- "extra_seconds": {
-  "B,D": 1945.9795188903809
  },
  "last_prompt_token": {
   "n": 1002,

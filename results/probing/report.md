@@ -183,17 +183,24 @@ C fixed; * = output of a full-attention block.
 
 ## Screening: working vs. answer-only
 
-Qwen3.5-9B (thinking off), 210 base-10 additions.
+210 base-10 additions, thinking off. Digits: share of answer digits right; bare: share of responses that are only a boxed answer.
 
-| Digits | Prompt | Accuracy [Wilson 95% CI] |
-|---|---|---|
-| regular | working | 210/210 (100.0%) [98.2, 100.0] |
-| regular | answer_only | 185/210 (88.1%) [83.0, 91.8] |
-| digit | working | 70/210 (33.3%) [27.3, 40.0] |
-| digit | answer_only | 0/210 (0.0%) [0.0, 1.8] |
+| Model | Digits | Prompt | Accuracy [Wilson 95% CI] | Answer digits right | Bare |
+|---|---|---|---|---:|---:|
+| Qwen3.5-9B | regular | working | 210/210 (100.0%) [98.2, 100.0] | 100.0% | 0.0% |
+| Qwen3.5-9B | regular | answer_only | 185/210 (88.1%) [83.0, 91.8] | 90.4% | 100.0% |
+| Qwen3.5-9B | digit | working | 70/210 (33.3%) [27.3, 40.0] | 56.0% | 0.0% |
+| Qwen3.5-9B | digit | answer_only | 0/210 (0.0%) [0.0, 1.8] | 7.0% | 95.2% |
+| Qwen3.5-27B | regular | working | 210/210 (100.0%) [98.2, 100.0] | 100.0% | 0.0% |
+| Qwen3.5-27B | regular | answer_only | 210/210 (100.0%) [98.2, 100.0] | 100.0% | 100.0% |
+| Qwen3.5-27B | digit | working | 98/210 (46.7%) [40.0, 53.4] | 60.3% | 0.0% |
+| Qwen3.5-27B | digit | answer_only | 0/210 (0.0%) [0.0, 1.8] | 10.1% | 100.0% |
 
-| Comparison | Only first correct | Only second correct | Exact McNemar p |
-|---|---:|---:|---:|
-| digit/working vs digit/answer_only | 70 | 0 | 1.7e-21 |
-| regular/working vs regular/answer_only | 25 | 0 | 6e-08 |
-| regular/answer_only vs digit/answer_only | 185 | 0 | 4.1e-56 |
+| Model | Comparison | Only first correct | Only second correct | Exact McNemar p |
+|---|---|---:|---:|---:|
+| Qwen3.5-9B | digit/working vs digit/answer_only | 70 | 0 | 1.7e-21 |
+| Qwen3.5-9B | regular/working vs regular/answer_only | 25 | 0 | 6e-08 |
+| Qwen3.5-9B | regular/answer_only vs digit/answer_only | 185 | 0 | 4.1e-56 |
+| Qwen3.5-27B | digit/working vs digit/answer_only | 98 | 0 | 6.3e-30 |
+| Qwen3.5-27B | regular/working vs regular/answer_only | 0 | 0 | 1 |
+| Qwen3.5-27B | regular/answer_only vs digit/answer_only | 210 | 0 | 1.2e-63 |
